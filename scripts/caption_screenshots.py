@@ -4,12 +4,11 @@
 #
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["numpy==2.5.5", "pillow==13.0.0"]
+# dependencies = ["pillow==13.0.0"]
 # ///
-"""Writes Play screenshots 1 to 3 for other languages, with the caption translated.
+"""Writes Play screenshots 1 to 3 for every listing, with its translated caption.
 
-The en-US screenshots are the only source, so each one has its English caption painted
-over before the translated caption is drawn on top.
+The portrait and transparent controls in assets/play-screenshots are the source.
 
 Arabic, Hindi, and Thai need Pillow's complex text layout, which needs FriBiDi installed
 (brew install fribidi), and the fonts for scripts Inter lacks are the ones macOS ships.
@@ -20,15 +19,16 @@ usage: caption_screenshots.py [--font LANGUAGE=PATH[:INDEX] ...] [LOCALE ...]
 import argparse
 from pathlib import Path
 
-import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps, features
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTINGS = ROOT / "app/src/main/play/listings"
 INTER = ROOT / "app/src/main/res/font/inter_variable.ttf"
+ASSETS = Path(__file__).resolve().parent / "assets/play-screenshots"
 
 # One caption per screenshot, in the order of 1.jpg, 2.jpg, and 3.jpg.
 CAPTIONS = {
+    "en-US": ["True mirror view", "Brightness control", "Ring light"],
     "ar": ["مرآة حقيقية", "التحكم في السطوع", "ضوء حلقي"],
     "de-DE": ["Seitenrichtiger Spiegel", "Helligkeitsregelung", "Ringlicht"],
     "es-419": ["Espejo real", "Control de brillo", "Aro de luz"],
@@ -77,44 +77,47 @@ def caption_font(locale: str, fonts: dict[str, tuple[str, int, int]]) -> ImageFo
     return font
 
 
-def pill_box(image: Image.Image) -> tuple[int, int, int, int]:
-    """Finds the caption pill by its colour, on the rows between the cup and the controls."""
-    pixels = np.asarray(image.convert("RGB")).astype(int)
-    is_pill = np.abs(pixels - np.array(PILL_COLOUR)).sum(axis=2) < 14
-    rows = [y for y in range(1370, 1545) if is_pill[y].sum() > 100]
-    top, bottom = min(rows), max(rows)
-    xs = np.nonzero(is_pill[(top + bottom) // 2])[0]
-    # The caption's letters split its centre row into runs; the widest group of runs is the pill.
-    spans, start, previous = [], xs[0], xs[0]
-    for x in xs[1:]:
-        if x - previous > 80:
-            spans.append((start, previous))
-            start = x
-        previous = x
-    spans.append((start, previous))
-    left, right = max(spans, key=lambda span: span[1] - span[0])
-    return left, top, right, bottom
-
-
-def paint_over(image: Image.Image, box: tuple[int, int, int, int]) -> Image.Image:
-    """Blends the rows above and below the box across it, with grain from the photo above."""
-    margin = 6
-    left, top, right, bottom = (
-        box[0] - margin,
-        box[1] - margin,
-        box[2] + margin,
-        box[3] + margin,
-    )
-    pixels = np.asarray(image.convert("RGB")).astype(float)
-    blurred = np.asarray(image.convert("RGB").filter(ImageFilter.GaussianBlur(3))).astype(float)
-    height = bottom - top + 1
-    above = blurred[top - 4 : top].mean(axis=0)[left : right + 1]
-    below = blurred[bottom + 1 : bottom + 5].mean(axis=0)[left : right + 1]
-    weight = np.linspace(0, 1, height)[:, None, None]
-    grain_rows = slice(top - height - 10, top - 10)
-    grain = pixels[grain_rows, left : right + 1] - blurred[grain_rows, left : right + 1]
-    pixels[top : bottom + 1, left : right + 1] = above * (1 - weight) + below * weight + grain
-    return Image.fromarray(np.clip(pixels, 0, 255).astype(np.uint8))
+def screenshot_bases() -> list[Image.Image]:
+    portrait = ImageOps.exif_transpose(Image.open(ASSETS / "portrait.jpg")).convert("RGB")
+    size = (1220, 2169)
+    pane = ImageOps.fit(portrait, (605, size[1]), Image.Resampling.LANCZOS, centering=(0.52, 0.5))
+    mirrored = ImageOps.mirror(pane)
+    images = []
+    for number, controls in enumerate(["controls", "brightness-controls", "ring-light-controls"]):
+        image = Image.new("RGB", size, "white")
+        left = mirrored if number == 0 else ImageEnhance.Brightness(mirrored).enhance(0.7)
+        image.paste(left, (0, 0))
+        if number == 2:
+            ring_colour = (255, 167, 87)
+            image.paste(ring_colour, (615, 0, *size))
+            reflection = ImageOps.fit(
+                portrait, (932, 1881), Image.Resampling.LANCZOS, centering=(0.52, 0.5)
+            )
+            # Each comparison pane keeps a whole face, including inside the smaller light frame.
+            right = ImageOps.fit(reflection, (461, 1881), Image.Resampling.LANCZOS)
+            lit = Image.blend(
+                ImageEnhance.Brightness(right).enhance(1.16),
+                Image.new("RGB", right.size, (255, 193, 111)),
+                0.22,
+            )
+            # The screen lights the face and hands more than the room behind them.
+            falloff = Image.new("L", right.size)
+            ImageDraw.Draw(falloff).ellipse((-150, 220, 650, 1900), fill=255)
+            falloff = falloff.filter(ImageFilter.GaussianBlur(130))
+            right = Image.composite(lit, right, falloff)
+            mask = Image.new("L", (932 * SUPERSAMPLING, 1881 * SUPERSAMPLING))
+            ImageDraw.Draw(mask).rounded_rectangle(
+                (0, 0, mask.width - 1, mask.height - 1), radius=84 * SUPERSAMPLING, fill=255
+            )
+            mask = mask.resize((932, 1881), Image.Resampling.LANCZOS).crop((471, 0, 932, 1881))
+            image.paste(right, (615, 144), mask)
+        else:
+            right = pane if number == 0 else ImageEnhance.Brightness(pane).enhance(1.1)
+            image.paste(right, (615, 0))
+        toolbar = Image.open(ASSETS / f"{controls}.png").convert("RGBA")
+        image.paste(toolbar, (202, 2121 - toolbar.height), toolbar)
+        images.append(image)
+    return images
 
 
 def draw_caption(image: Image.Image, text: str, font: ImageFont.FreeTypeFont) -> Image.Image:
@@ -175,13 +178,13 @@ def main() -> None:
     if needs_layout and not features.check("raqm"):
         parser.error(f"{', '.join(sorted(needs_layout))} need FriBiDi: brew install fribidi")
 
+    bases = screenshot_bases()
     for locale in locales:
         font = caption_font(locale, fonts)
         target = LISTINGS / locale / "graphics/phone-screenshots"
         target.mkdir(parents=True, exist_ok=True)
         for number, text in enumerate(CAPTIONS[locale], start=1):
-            source = Image.open(LISTINGS / "en-US/graphics/phone-screenshots" / f"{number}.jpg")
-            image = draw_caption(paint_over(source, pill_box(source)), text, font)
+            image = draw_caption(bases[number - 1], text, font)
             image.save(target / f"{number}.jpg", quality=90, subsampling=0)
             print(f"{locale}/{number}.jpg: {text}")
 
