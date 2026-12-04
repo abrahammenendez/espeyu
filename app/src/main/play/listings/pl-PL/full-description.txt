@@ -1,0 +1,19 @@
+Lustro na cały ekran, które domyślnie pokazuje prawdziwy obraz. Ma stopklatkę, zoom, regulację jasności i lampę pierścieniową na ekranie.
+
+Przedni aparat w telefonie pokazuje lustrzane odbicie. Nikt cię tak nie widzi. Espeyu pozwala zobaczyć się tak, jak widzą cię inni, a lustrzane odbicie jest pod ręką, kiedy go potrzebujesz.
+
+Funkcje:
+
+* Przedni lub tylny aparat na całym ekranie.
+* Przełączanie między prawdziwym obrazem a lustrzanym odbiciem.
+* Stopklatka, żeby spokojnie się sobie przyjrzeć bez zastygania w bezruchu.
+* Powiększanie przez rozsunięcie palców.
+* Regulacja jasności ekranu bez zmiany ustawień telefonu.
+* Lampa pierścieniowa na krawędzi ekranu, która oświetla twarz światłem od dziennego po ciepłe.
+* Działa w pionie i w poziomie.
+
+Espeyu prosi tylko o dostęp do aparatu. Aplikacja nie ma możliwości połączenia się z internetem, więc nic, co w niej robisz, nie opuszcza telefonu.
+
+Bez zdjęć, bez filmów, bez kont, bez reklam, bez zakupów w aplikacji, bez analityki.
+
+Bezpłatna aplikacja open source: https://github.com/abrahammenendez/espeyu

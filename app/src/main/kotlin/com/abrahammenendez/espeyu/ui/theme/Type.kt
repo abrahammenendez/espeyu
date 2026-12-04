@@ -7,6 +7,7 @@ import androidx.compose.material3.Typography
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.LineBreak
 import com.abrahammenendez.espeyu.R
 
 // Variable fonts: each FontWeight drives the wght axis. minSdk 26 is Android O, where variable
@@ -19,6 +20,10 @@ private val Inter =
     )
 
 private val Buenard = FontFamily(Font(R.font.buenard_variable, FontWeight.Normal))
+
+// Japanese has no spaces, so the default breaks a line between any two characters, even inside a
+// word. Phrase breaking keeps words whole there, and changes nothing where spaces separate words.
+private val BodyLineBreak = LineBreak.Simple.copy(wordBreak = LineBreak.WordBreak.Phrase)
 
 private val baseline = Typography()
 
@@ -44,9 +49,9 @@ internal val EspeyuTypography =
         titleLarge = baseline.titleLarge.copy(fontFamily = Inter),
         titleMedium = baseline.titleMedium.copy(fontFamily = Inter),
         titleSmall = baseline.titleSmall.copy(fontFamily = Inter),
-        bodyLarge = baseline.bodyLarge.copy(fontFamily = Buenard),
-        bodyMedium = baseline.bodyMedium.copy(fontFamily = Buenard),
-        bodySmall = baseline.bodySmall.copy(fontFamily = Buenard),
+        bodyLarge = baseline.bodyLarge.copy(fontFamily = Buenard, lineBreak = BodyLineBreak),
+        bodyMedium = baseline.bodyMedium.copy(fontFamily = Buenard, lineBreak = BodyLineBreak),
+        bodySmall = baseline.bodySmall.copy(fontFamily = Buenard, lineBreak = BodyLineBreak),
         labelLarge = baseline.labelLarge.copy(fontFamily = Inter),
         labelMedium = baseline.labelMedium.copy(fontFamily = Inter),
         labelSmall = baseline.labelSmall.copy(fontFamily = Inter),
