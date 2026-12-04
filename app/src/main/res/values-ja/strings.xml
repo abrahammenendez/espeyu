@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">反転せずに表示</string>
+    <string name="action_show_mirrored_view">左右反転して表示</string>
+    <string name="action_switch_lens">カメラを切り替え</string>
+    <string name="action_freeze">映像を一時停止</string>
+    <string name="action_unfreeze">一時停止を解除</string>
+    <string name="action_turn_brightness_on">画面の明るさを手動で調整</string>
+    <string name="action_turn_brightness_off">システムの明るさに戻す</string>
+    <string name="action_turn_ring_light_on">リングライトをオンにする</string>
+    <string name="action_turn_ring_light_off">リングライトをオフにする</string>
+
+    <string name="action_about">Espeyu について</string>
+
+    <string name="slider_brightness">画面の明るさ</string>
+    <string name="slider_warmth">リングライトの色温度</string>
+
+    <string name="about_summary">左右反転しない、全画面のモダンな鏡アプリ。プライバシー重視で、無料・広告なし・オープンソースです。</string>
+    <string name="about_version">バージョン：%1$s</string>
+    <string name="about_author">作者：Abraham Menéndez</string>
+    <string name="about_license">ライセンス：AGPL-3.0-or-later。AndroidX、Kotlin、Material Symbols は Apache-2.0、Inter と Buenard は OFL-1.1 です。</string>
+    <string name="about_source">ソースコード／問題の報告：</string>
+    <string name="about_privacy_policy">プライバシーポリシー：</string>
+    <string name="about_close">閉じる</string>
+
+    <string name="permission_rationale">Espeyu にはカメラへのアクセスが必要です。録画、保存、送信は一切しません。</string>
+    <string name="permission_grant">カメラを許可</string>
+    <string name="permission_denied">Espeyu はカメラなしでは使えません。システムの設定で許可できます。</string>
+    <string name="permission_open_settings">設定を開く</string>
+</resources>

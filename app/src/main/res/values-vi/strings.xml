@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">Hiển thị hình ảnh thật</string>
+    <string name="action_show_mirrored_view">Hiển thị hình ảnh phản chiếu</string>
+    <string name="action_switch_lens">Chuyển camera</string>
+    <string name="action_freeze">Dừng hình</string>
+    <string name="action_unfreeze">Bỏ dừng hình</string>
+    <string name="action_turn_brightness_on">Tự chỉnh độ sáng màn hình</string>
+    <string name="action_turn_brightness_off">Khôi phục độ sáng hệ thống</string>
+    <string name="action_turn_ring_light_on">Bật đèn vòng</string>
+    <string name="action_turn_ring_light_off">Tắt đèn vòng</string>
+
+    <string name="action_about">Giới thiệu về Espeyu</string>
+
+    <string name="slider_brightness">Độ sáng màn hình</string>
+    <string name="slider_warmth">Độ ấm của đèn vòng</string>
+
+    <string name="about_summary">Gương thật toàn màn hình, hiện đại và tôn trọng quyền riêng tư. Miễn phí, không quảng cáo, mã nguồn mở.</string>
+    <string name="about_version">Phiên bản: %1$s</string>
+    <string name="about_author">Tác giả: Abraham Menéndez</string>
+    <string name="about_license">Giấy phép: AGPL-3.0-or-later, cùng AndroidX, Kotlin và Material Symbols theo Apache-2.0, Inter và Buenard theo OFL-1.1.</string>
+    <string name="about_source">Mã nguồn/Báo lỗi:</string>
+    <string name="about_privacy_policy">Chính sách quyền riêng tư:</string>
+    <string name="about_close">Đóng</string>
+
+    <string name="permission_rationale">Espeyu cần quyền truy cập camera. Không có gì được ghi hình, lưu lại hay gửi đi đâu cả.</string>
+    <string name="permission_grant">Cho phép dùng camera</string>
+    <string name="permission_denied">Espeyu không thể hoạt động nếu không có quyền truy cập camera. Bạn có thể cấp quyền trong phần cài đặt hệ thống.</string>
+    <string name="permission_open_settings">Mở cài đặt</string>
+</resources>

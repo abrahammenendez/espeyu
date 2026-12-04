@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">Seitenrichtige Ansicht anzeigen</string>
+    <string name="action_show_mirrored_view">Gespiegelte Ansicht anzeigen</string>
+    <string name="action_switch_lens">Kamera wechseln</string>
+    <string name="action_freeze">Bild einfrieren</string>
+    <string name="action_unfreeze">Einfrieren aufheben</string>
+    <string name="action_turn_brightness_on">Bildschirmhelligkeit selbst einstellen</string>
+    <string name="action_turn_brightness_off">Systemhelligkeit wiederherstellen</string>
+    <string name="action_turn_ring_light_on">Ringlicht einschalten</string>
+    <string name="action_turn_ring_light_off">Ringlicht ausschalten</string>
+
+    <string name="action_about">Über Espeyu</string>
+
+    <string name="slider_brightness">Bildschirmhelligkeit</string>
+    <string name="slider_warmth">Lichtfarbe des Ringlichts</string>
+
+    <string name="about_summary">Ein moderner, seitenrichtiger Spiegel im Vollbild, der deine Privatsphäre respektiert. Kostenlos, ohne Werbung, Open Source.</string>
+    <string name="about_version">Version: %1$s</string>
+    <string name="about_author">Autor: Abraham Menéndez</string>
+    <string name="about_license">Lizenzen: AGPL-3.0-or-later, dazu AndroidX, Kotlin und Material Symbols unter Apache-2.0 sowie Inter und Buenard unter OFL-1.1.</string>
+    <string name="about_source">Quellcode/Fehlerberichte:</string>
+    <string name="about_privacy_policy">Datenschutzerklärung:</string>
+    <string name="about_close">Schließen</string>
+
+    <string name="permission_rationale">Espeyu braucht Zugriff auf deine Kamera. Es wird nichts aufgenommen, gespeichert oder irgendwohin gesendet.</string>
+    <string name="permission_grant">Kamera erlauben</string>
+    <string name="permission_denied">Ohne Kamerazugriff funktioniert Espeyu nicht. Du kannst ihn in den Systemeinstellungen erlauben.</string>
+    <string name="permission_open_settings">Einstellungen öffnen</string>
+</resources>

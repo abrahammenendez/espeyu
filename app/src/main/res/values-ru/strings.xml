@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">Показать реальный вид</string>
+    <string name="action_show_mirrored_view">Показать зеркальный вид</string>
+    <string name="action_switch_lens">Сменить камеру</string>
+    <string name="action_freeze">Заморозить кадр</string>
+    <string name="action_unfreeze">Разморозить кадр</string>
+    <string name="action_turn_brightness_on">Задать яркость экрана вручную</string>
+    <string name="action_turn_brightness_off">Вернуть системную яркость</string>
+    <string name="action_turn_ring_light_on">Включить кольцевую лампу</string>
+    <string name="action_turn_ring_light_off">Выключить кольцевую лампу</string>
+
+    <string name="action_about">О приложении Espeyu</string>
+
+    <string name="slider_brightness">Яркость экрана</string>
+    <string name="slider_warmth">Оттенок кольцевой лампы</string>
+
+    <string name="about_summary">Современное полноэкранное зеркало, которое не переворачивает изображение и бережёт вашу приватность. Бесплатно, без рекламы, с открытым кодом.</string>
+    <string name="about_version">Версия: %1$s</string>
+    <string name="about_author">Автор: Abraham Menéndez</string>
+    <string name="about_license">Лицензии: AGPL-3.0-or-later, а также Apache-2.0 для AndroidX, Kotlin и Material Symbols и OFL-1.1 для Inter и Buenard.</string>
+    <string name="about_source">Исходный код/Сообщить о проблеме:</string>
+    <string name="about_privacy_policy">Политика конфиденциальности:</string>
+    <string name="about_close">Закрыть</string>
+
+    <string name="permission_rationale">Espeyu нужен доступ к камере. Ничего не записывается, не сохраняется и никуда не отправляется.</string>
+    <string name="permission_grant">Разрешить доступ к камере</string>
+    <string name="permission_denied">Без доступа к камере Espeyu не работает. Его можно разрешить в настройках системы.</string>
+    <string name="permission_open_settings">Открыть настройки</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">แสดงภาพจริง</string>
+    <string name="action_show_mirrored_view">แสดงภาพแบบกระจกเงา</string>
+    <string name="action_switch_lens">สลับกล้อง</string>
+    <string name="action_freeze">หยุดภาพ</string>
+    <string name="action_unfreeze">ยกเลิกการหยุดภาพ</string>
+    <string name="action_turn_brightness_on">ปรับความสว่างหน้าจอเอง</string>
+    <string name="action_turn_brightness_off">กลับไปใช้ความสว่างของระบบ</string>
+    <string name="action_turn_ring_light_on">เปิดไฟวงแหวน</string>
+    <string name="action_turn_ring_light_off">ปิดไฟวงแหวน</string>
+
+    <string name="action_about">เกี่ยวกับ Espeyu</string>
+
+    <string name="slider_brightness">ความสว่างหน้าจอ</string>
+    <string name="slider_warmth">โทนสีของไฟวงแหวน</string>
+
+    <string name="about_summary">กระจกจริงแบบเต็มจอที่ทันสมัยและให้ความสำคัญกับความเป็นส่วนตัว ใช้ฟรี ไม่มีโฆษณา และเป็นโอเพนซอร์ส</string>
+    <string name="about_version">เวอร์ชัน: %1$s</string>
+    <string name="about_author">ผู้พัฒนา: Abraham Menéndez</string>
+    <string name="about_license">สัญญาอนุญาต: AGPL-3.0-or-later โดย AndroidX, Kotlin และ Material Symbols ใช้ Apache-2.0 ส่วน Inter และ Buenard ใช้ OFL-1.1</string>
+    <string name="about_source">ซอร์สโค้ด/แจ้งปัญหา:</string>
+    <string name="about_privacy_policy">นโยบายความเป็นส่วนตัว:</string>
+    <string name="about_close">ปิด</string>
+
+    <string name="permission_rationale">Espeyu ต้องเข้าถึงกล้องของคุณ แอปไม่บันทึก ไม่จัดเก็บ และไม่ส่งข้อมูลใดๆ ออกไป</string>
+    <string name="permission_grant">อนุญาตให้ใช้กล้อง</string>
+    <string name="permission_denied">Espeyu ทำงานไม่ได้หากไม่มีสิทธิ์เข้าถึงกล้อง คุณอนุญาตได้ในการตั้งค่าระบบ</string>
+    <string name="permission_open_settings">เปิดการตั้งค่า</string>
+</resources>

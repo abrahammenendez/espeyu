@@ -1,0 +1,19 @@
+Um espelho em tela cheia que mostra sua imagem real por padrão, com congelamento de imagem, zoom, controle de brilho e um anel de luz (ring light) na tela.
+
+A câmera frontal do seu celular mostra sua imagem invertida, como um espelho. Ninguém vê você assim. O Espeyu deixa você se ver como os outros veem, e a imagem espelhada continua lá para quando você quiser.
+
+Recursos:
+
+* Use a câmera frontal ou a traseira, em tela cheia.
+* Alterne entre a imagem real e a imagem espelhada.
+* Congele a imagem para observá-la com calma, sem precisar manter a pose.
+* Use o gesto de pinça para dar zoom.
+* Ajuste o brilho da tela sem mudar a configuração do celular.
+* Ilumine o rosto com um anel de luz na borda da tela, da luz do dia à luz quente.
+* Use na vertical ou na horizontal.
+
+O Espeyu só pede acesso à câmera. Ele não tem como se conectar à internet, então nada do que você faz no app sai do seu celular.
+
+Sem fotos, sem vídeos, sem contas, sem anúncios, sem compras no app, sem rastreamento.
+
+Gratuito e de código aberto: https://github.com/abrahammenendez/espeyu

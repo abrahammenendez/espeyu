@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">반전 없이 보기</string>
+    <string name="action_show_mirrored_view">좌우 반전해서 보기</string>
+    <string name="action_switch_lens">카메라 전환</string>
+    <string name="action_freeze">화면 정지</string>
+    <string name="action_unfreeze">화면 정지 해제</string>
+    <string name="action_turn_brightness_on">화면 밝기 직접 조절</string>
+    <string name="action_turn_brightness_off">시스템 밝기로 되돌리기</string>
+    <string name="action_turn_ring_light_on">링 라이트 켜기</string>
+    <string name="action_turn_ring_light_off">링 라이트 끄기</string>
+
+    <string name="action_about">Espeyu 정보</string>
+
+    <string name="slider_brightness">화면 밝기</string>
+    <string name="slider_warmth">링 라이트 색온도</string>
+
+    <string name="about_summary">좌우가 바뀌지 않는 모던한 전체 화면 거울. 개인정보를 지키며, 무료이고 광고 없는 오픈소스 앱입니다.</string>
+    <string name="about_version">버전: %1$s</string>
+    <string name="about_author">개발자: Abraham Menéndez</string>
+    <string name="about_license">라이선스: AGPL-3.0-or-later. AndroidX, Kotlin, Material Symbols는 Apache-2.0, Inter와 Buenard는 OFL-1.1입니다.</string>
+    <string name="about_source">소스 코드/문제 신고:</string>
+    <string name="about_privacy_policy">개인정보처리방침:</string>
+    <string name="about_close">닫기</string>
+
+    <string name="permission_rationale">Espeyu를 사용하려면 카메라 접근 권한이 필요합니다. 녹화, 저장, 전송은 일절 하지 않습니다.</string>
+    <string name="permission_grant">카메라 허용</string>
+    <string name="permission_denied">카메라 접근 권한이 없으면 Espeyu를 사용할 수 없습니다. 시스템 설정에서 허용할 수 있습니다.</string>
+    <string name="permission_open_settings">설정 열기</string>
+</resources>

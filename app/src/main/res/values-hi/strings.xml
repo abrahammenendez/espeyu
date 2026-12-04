@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">असली छवि दिखाएं</string>
+    <string name="action_show_mirrored_view">आईने जैसी उलटी छवि दिखाएं</string>
+    <string name="action_switch_lens">कैमरा बदलें</string>
+    <string name="action_freeze">फ़्रेम रोकें</string>
+    <string name="action_unfreeze">फ़्रेम फिर से चलाएं</string>
+    <string name="action_turn_brightness_on">स्क्रीन की चमक खुद सेट करें</string>
+    <string name="action_turn_brightness_off">सिस्टम की चमक वापस लाएं</string>
+    <string name="action_turn_ring_light_on">रिंग लाइट चालू करें</string>
+    <string name="action_turn_ring_light_off">रिंग लाइट बंद करें</string>
+
+    <string name="action_about">Espeyu के बारे में</string>
+
+    <string name="slider_brightness">स्क्रीन की चमक</string>
+    <string name="slider_warmth">रिंग लाइट का रंग</string>
+
+    <string name="about_summary">फ़ुल-स्क्रीन असली आईना, जो आधुनिक है और आपकी निजता का ध्यान रखता है। मुफ़्त, बिना विज्ञापन, ओपन सोर्स।</string>
+    <string name="about_version">वर्शन: %1$s</string>
+    <string name="about_author">डेवलपर: Abraham Menéndez</string>
+    <string name="about_license">लाइसेंस: AGPL-3.0-or-later; AndroidX, Kotlin और Material Symbols के लिए Apache-2.0, और Inter और Buenard के लिए OFL-1.1.</string>
+    <string name="about_source">सोर्स कोड/समस्या बताएं:</string>
+    <string name="about_privacy_policy">निजता नीति:</string>
+    <string name="about_close">बंद करें</string>
+
+    <string name="permission_rationale">Espeyu को आपके कैमरे का ऐक्सेस चाहिए। कुछ भी रिकॉर्ड, सेव या कहीं भेजा नहीं जाता।</string>
+    <string name="permission_grant">कैमरे की अनुमति दें</string>
+    <string name="permission_denied">कैमरे के ऐक्सेस के बिना Espeyu काम नहीं कर सकता। आप सिस्टम सेटिंग में इसकी अनुमति दे सकते हैं।</string>
+    <string name="permission_open_settings">सेटिंग खोलें</string>
+</resources>

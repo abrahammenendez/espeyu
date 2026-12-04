@@ -4,11 +4,11 @@ SPDX-PackageDownloadLocation = "https://github.com/abrahammenendez/espeyu"
 
 [[annotations]]
 path = [
-    ".claude/**",
     ".commitlintrc.yml",
     ".github/**",
     ".gitignore",
     ".releaserc.json",
+    "AGENTS.md",
     "CONTRIBUTING.md",
     "LICENSE",
     "PRIVACY.md",

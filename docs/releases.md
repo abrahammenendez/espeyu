@@ -42,9 +42,32 @@ a side whose long side is at most twice the short one.
 English is the default language, so it is the listing anyone without a
 translation sees. `listings/es-ES/` and `listings/es-419/` hold the Spanish text
 for Spain and Latin America, which differ only in a few words, and the same phone
-screenshots with Spanish titles. Neither has its own icon or feature graphic, so
-Play shows the English ones. Play documents no fallback from one Spanish listing
-to the other, so a change to one goes into both. Release notes stay English only.
+screenshots with Spanish titles. `ar`, `de-DE`, `fr-FR`, `hi-IN`, `id`, `it-IT`,
+`ja-JP`, `ko-KR`, `pt-BR`, `ru-RU`, `th`, `tr-TR`, and `vi` hold Arabic, German,
+French, Hindi, Indonesian, Italian, Japanese, Korean, Brazilian Portuguese,
+Russian, Thai, Turkish, and Vietnamese the same way. A language gets a listing
+and a translation of the app once about 20 million Android phones that Play
+reaches run in it. None
+has its own icon or feature graphic, so Play shows the English ones. Play
+documents no fallback from one Spanish listing to the other, so a change to one
+goes into both. Release notes stay English only.
+
+Two scripts make the translated screenshots, and each lists its Python packages
+at the top, so `uv run` installs them. Arabic, Hindi, and Thai captions also need
+FriBiDi (`brew install fribidi`) for Pillow to join and order their letters.
+[`caption_screenshots.py`](../scripts/caption_screenshots.py) holds the
+captions of screenshots 1 to 3 and draws each one over the English caption.
+[`capture_screenshots.py`](../scripts/capture_screenshots.py) takes screenshot
+4, the camera prompt, from an emulator with the debug build installed, in every
+listing's language, English included. With `--walkthrough DIR` it also saves
+the denied prompt and the about dialog with the text on each, which is how a
+translation gets checked on a real screen.
+
+```sh
+uv run scripts/caption_screenshots.py de-DE  # or no locale, for all of them
+./gradlew installDebug
+uv run scripts/capture_screenshots.py --walkthrough /tmp/espeyu-walkthrough
+```
 
 The default language and the contact details sit together in `play/`, because
 Play replaces them as one: a detail missing from the repository is blanked.

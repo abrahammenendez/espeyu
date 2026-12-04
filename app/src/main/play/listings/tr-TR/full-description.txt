@@ -1,0 +1,19 @@
+Varsayılan olarak gerçek görüntünüzü gösteren tam ekran bir ayna. Görüntü dondurma, yakınlaştırma, parlaklık ayarı ve ekranda halka ışık içerir.
+
+Telefonunuzun ön kamerası sizi bir ayna gibi ters gösterir. Oysa sizi kimse böyle görmez. Espeyu ile kendinizi başkalarının gördüğü gibi görürsünüz; ayna görüntüsü de istediğiniz zaman bir dokunuş uzağınızda.
+
+Özellikler:
+
+* Ön veya arka kamerayı tam ekran kullanın.
+* Gerçek görüntü ile ayna görüntüsü arasında geçiş yapın.
+* Kıpırdamadan durmak zorunda kalmadan yakından bakmak için görüntüyü dondurun.
+* Yakınlaştırmak için iki parmağınızı açın.
+* Telefonunuzun ayarını değiştirmeden ekran parlaklığını ayarlayın.
+* Ekranın kenarındaki halka ışıkla yüzünüzü gün ışığından sıcak ışığa kadar aydınlatın.
+* Dikey veya yatay kullanın.
+
+Espeyu yalnızca kamera erişimi ister. İnternete bağlanmasının hiçbir yolu yoktur, bu yüzden uygulamada yaptığınız hiçbir şey telefonunuzdan çıkmaz.
+
+Fotoğraf yok, video yok, hesap yok, reklam yok, uygulama içi satın alma yok, analiz yok.
+
+Ücretsiz ve açık kaynak: https://github.com/abrahammenendez/espeyu

@@ -1,0 +1,19 @@
+Ein Spiegel im Vollbild, der dich standardmäßig seitenrichtig zeigt, mit Standbild, Zoom, Helligkeitsregelung und einem Ringlicht auf dem Bildschirm.
+
+Die Frontkamera deines Handys zeigt dich seitenverkehrt, wie ein Spiegel. So sieht dich aber niemand. Mit Espeyu siehst du dich so, wie andere dich sehen, und die gespiegelte Ansicht ist trotzdem da, wenn du sie brauchst.
+
+Funktionen:
+
+* Front- oder Rückkamera im Vollbild nutzen.
+* Zwischen seitenrichtiger und gespiegelter Ansicht wechseln.
+* Das Bild einfrieren und in Ruhe ansehen, ohne stillhalten zu müssen.
+* Mit zwei Fingern zoomen.
+* Die Bildschirmhelligkeit einstellen, ohne die Einstellung deines Handys zu ändern.
+* Dein Gesicht mit einem Ringlicht am Bildschirmrand ausleuchten, von Tageslicht bis warmweiß.
+* Im Hoch- oder Querformat nutzen.
+
+Espeyu fragt nur nach dem Zugriff auf die Kamera. Die App kann keine Verbindung zum Internet herstellen, also verlässt nichts, was du darin tust, jemals dein Handy.
+
+Keine Fotos, keine Videos, keine Konten, keine Werbung, keine In-App-Käufe, kein Tracking.
+
+Kostenlos und Open Source: https://github.com/abrahammenendez/espeyu

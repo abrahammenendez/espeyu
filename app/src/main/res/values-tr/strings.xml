@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">Gerçek görüntüyü göster</string>
+    <string name="action_show_mirrored_view">Ayna görüntüsünü göster</string>
+    <string name="action_switch_lens">Kamerayı değiştir</string>
+    <string name="action_freeze">Görüntüyü dondur</string>
+    <string name="action_unfreeze">Dondurmayı kaldır</string>
+    <string name="action_turn_brightness_on">Ekran parlaklığını elle ayarla</string>
+    <string name="action_turn_brightness_off">Sistem parlaklığına dön</string>
+    <string name="action_turn_ring_light_on">Halka ışığı aç</string>
+    <string name="action_turn_ring_light_off">Halka ışığı kapat</string>
+
+    <string name="action_about">Espeyu hakkında</string>
+
+    <string name="slider_brightness">Ekran parlaklığı</string>
+    <string name="slider_warmth">Halka ışığın renk sıcaklığı</string>
+
+    <string name="about_summary">Modern, gizliliğe önem veren, tam ekran gerçek ayna. Ücretsiz, reklamsız ve açık kaynak.</string>
+    <string name="about_version">Sürüm: %1$s</string>
+    <string name="about_author">Geliştirici: Abraham Menéndez</string>
+    <string name="about_license">Lisanslar: AGPL-3.0-or-later; AndroidX, Kotlin ve Material Symbols için Apache-2.0, Inter ve Buenard için OFL-1.1.</string>
+    <string name="about_source">Kaynak kodu/Sorun bildir:</string>
+    <string name="about_privacy_policy">Gizlilik politikası:</string>
+    <string name="about_close">Kapat</string>
+
+    <string name="permission_rationale">Espeyu\'nun kameranıza erişmesi gerekiyor. Hiçbir şey kaydedilmez, saklanmaz veya bir yere gönderilmez.</string>
+    <string name="permission_grant">Kameraya izin ver</string>
+    <string name="permission_denied">Espeyu kamera erişimi olmadan çalışamaz. Sistem ayarlarından izin verebilirsiniz.</string>
+    <string name="permission_open_settings">Ayarları aç</string>
+</resources>

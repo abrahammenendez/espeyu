@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">Mostra l’immagine reale</string>
+    <string name="action_show_mirrored_view">Mostra l’immagine specchiata</string>
+    <string name="action_switch_lens">Cambia fotocamera</string>
+    <string name="action_freeze">Blocca l’immagine</string>
+    <string name="action_unfreeze">Sblocca l’immagine</string>
+    <string name="action_turn_brightness_on">Imposta tu la luminosità dello schermo</string>
+    <string name="action_turn_brightness_off">Ripristina la luminosità di sistema</string>
+    <string name="action_turn_ring_light_on">Accendi la luce ad anello</string>
+    <string name="action_turn_ring_light_off">Spegni la luce ad anello</string>
+
+    <string name="action_about">Informazioni su Espeyu</string>
+
+    <string name="slider_brightness">Luminosità dello schermo</string>
+    <string name="slider_warmth">Tonalità della luce ad anello</string>
+
+    <string name="about_summary">Uno specchio reale a schermo intero, moderno e rispettoso della privacy. Gratis, senza pubblicità e open source.</string>
+    <string name="about_version">Versione: %1$s</string>
+    <string name="about_author">Autore: Abraham Menéndez</string>
+    <string name="about_license">Licenze: AGPL-3.0-or-later, con AndroidX, Kotlin e Material Symbols sotto Apache-2.0, e Inter e Buenard sotto OFL-1.1.</string>
+    <string name="about_source">Codice sorgente/Segnalazioni:</string>
+    <string name="about_privacy_policy">Informativa sulla privacy:</string>
+    <string name="about_close">Chiudi</string>
+
+    <string name="permission_rationale">Espeyu ha bisogno di accedere alla fotocamera. Niente viene registrato, salvato o inviato da nessuna parte.</string>
+    <string name="permission_grant">Consenti la fotocamera</string>
+    <string name="permission_denied">Espeyu non può funzionare senza accesso alla fotocamera. Puoi consentirlo nelle impostazioni di sistema.</string>
+    <string name="permission_open_settings">Apri impostazioni</string>
+</resources>

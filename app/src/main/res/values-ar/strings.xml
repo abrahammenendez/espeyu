@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">عرض الصورة الحقيقية</string>
+    <string name="action_show_mirrored_view">عرض الصورة المعكوسة</string>
+    <string name="action_switch_lens">تبديل الكاميرا</string>
+    <string name="action_freeze">تجميد الصورة</string>
+    <string name="action_unfreeze">إلغاء تجميد الصورة</string>
+    <string name="action_turn_brightness_on">ضبط سطوع الشاشة يدويًا</string>
+    <string name="action_turn_brightness_off">استعادة سطوع النظام</string>
+    <string name="action_turn_ring_light_on">تشغيل الضوء الحلقي</string>
+    <string name="action_turn_ring_light_off">إيقاف الضوء الحلقي</string>
+
+    <string name="action_about">حول Espeyu</string>
+
+    <string name="slider_brightness">سطوع الشاشة</string>
+    <string name="slider_warmth">دفء الضوء الحلقي</string>
+
+    <string name="about_summary">مرآة حقيقية بملء الشاشة، عصرية وتحترم خصوصيتك. مجانية وبلا إعلانات ومفتوحة المصدر.</string>
+    <string name="about_version">الإصدار: %1$s</string>
+    <string name="about_author">المطوّر: Abraham Menéndez</string>
+    <string name="about_license">التراخيص: AGPL-3.0-or-later، مع AndroidX وKotlin وMaterial Symbols بموجب Apache-2.0، وInter وBuenard بموجب OFL-1.1.</string>
+    <string name="about_source">الشيفرة المصدرية/الإبلاغ عن المشكلات:</string>
+    <string name="about_privacy_policy">سياسة الخصوصية:</string>
+    <string name="about_close">إغلاق</string>
+
+    <string name="permission_rationale">يحتاج Espeyu إلى الوصول إلى الكاميرا. لا يُسجَّل أي شيء ولا يُحفظ ولا يُرسَل إلى أي مكان.</string>
+    <string name="permission_grant">السماح بالوصول إلى الكاميرا</string>
+    <string name="permission_denied">لا يمكن أن يعمل Espeyu دون الوصول إلى الكاميرا. يمكنك السماح بذلك من إعدادات النظام.</string>
+    <string name="permission_open_settings">فتح الإعدادات</string>
+</resources>

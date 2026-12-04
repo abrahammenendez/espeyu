@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">Afficher l’image réelle</string>
+    <string name="action_show_mirrored_view">Afficher l’image inversée</string>
+    <string name="action_switch_lens">Changer de caméra</string>
+    <string name="action_freeze">Figer l’image</string>
+    <string name="action_unfreeze">Reprendre l’image en direct</string>
+    <string name="action_turn_brightness_on">Régler la luminosité de l’écran</string>
+    <string name="action_turn_brightness_off">Rétablir la luminosité du système</string>
+    <string name="action_turn_ring_light_on">Allumer l’anneau lumineux</string>
+    <string name="action_turn_ring_light_off">Éteindre l’anneau lumineux</string>
+
+    <string name="action_about">À propos d’Espeyu</string>
+
+    <string name="slider_brightness">Luminosité de l’écran</string>
+    <string name="slider_warmth">Teinte de l’anneau lumineux</string>
+
+    <string name="about_summary">Un vrai miroir plein écran, moderne et respectueux de votre vie privée. Gratuit, sans publicité et open source.</string>
+    <string name="about_version">Version : %1$s</string>
+    <string name="about_author">Auteur : Abraham Menéndez</string>
+    <string name="about_license">Licences : AGPL-3.0-or-later, avec AndroidX, Kotlin et Material Symbols sous Apache-2.0, et Inter et Buenard sous OFL-1.1.</string>
+    <string name="about_source">Code source/Signalements :</string>
+    <string name="about_privacy_policy">Politique de confidentialité :</string>
+    <string name="about_close">Fermer</string>
+
+    <string name="permission_rationale">Espeyu a besoin d’accéder à votre caméra. Rien n’est filmé, enregistré ni envoyé nulle part.</string>
+    <string name="permission_grant">Autoriser la caméra</string>
+    <string name="permission_denied">Espeyu ne peut pas fonctionner sans accès à la caméra. Vous pouvez l’autoriser dans les paramètres du système.</string>
+    <string name="permission_open_settings">Ouvrir les paramètres</string>
+</resources>

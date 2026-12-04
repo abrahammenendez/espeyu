@@ -1,0 +1,19 @@
+Gương toàn màn hình mặc định hiển thị hình ảnh thật của bạn, có dừng hình, thu phóng, chỉnh độ sáng và đèn vòng ngay trên màn hình.
+
+Camera trước của điện thoại hiển thị bạn bị ngược, giống như soi gương. Nhưng không ai nhìn thấy bạn như vậy cả. Với Espeyu, bạn thấy chính mình như cách người khác nhìn thấy bạn, và chế độ phản chiếu vẫn luôn sẵn sàng khi bạn cần.
+
+Tính năng:
+
+* Dùng camera trước hoặc sau ở chế độ toàn màn hình.
+* Chuyển đổi giữa hình ảnh thật và hình ảnh phản chiếu.
+* Dừng hình để ngắm kỹ mà không cần giữ yên tư thế.
+* Chụm hoặc mở hai ngón tay để thu phóng.
+* Chỉnh độ sáng màn hình mà không thay đổi cài đặt của điện thoại.
+* Chiếu sáng khuôn mặt bằng đèn vòng quanh viền màn hình, từ ánh sáng ban ngày đến ánh sáng ấm.
+* Dùng được cả khi cầm dọc lẫn cầm ngang.
+
+Espeyu chỉ xin quyền truy cập camera. Ứng dụng không có cách nào kết nối internet, nên mọi thứ bạn làm trong đó đều không bao giờ rời khỏi điện thoại của bạn.
+
+Không chụp ảnh, không quay video, không tài khoản, không quảng cáo, không mua hàng trong ứng dụng, không thu thập số liệu.
+
+Miễn phí và mã nguồn mở: https://github.com/abrahammenendez/espeyu

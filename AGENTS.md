@@ -96,7 +96,7 @@ separate job.
   Apache-2.0 header.
 - Every file carries SPDX headers, or is annotated in `REUSE.toml`. `reuse lint`
   has to pass.
-- The non-goals in @../CONTRIBUTING.md are binding.
+- The non-goals in @CONTRIBUTING.md are binding.
 - `main` takes pull requests only. Branch, open a PR, let CI go green, merge.
 - New code follows the conventions and style of the code around it.
 

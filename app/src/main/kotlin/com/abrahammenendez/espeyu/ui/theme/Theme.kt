@@ -9,6 +9,8 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.booleanResource
+import com.abrahammenendez.espeyu.R
 
 /**
  * Always dark: the only light this app should add to a room is the ring light, and a bright control
@@ -23,5 +25,9 @@ fun EspeyuTheme(content: @Composable () -> Unit) {
         } else {
             darkColorScheme()
         }
-    MaterialTheme(colorScheme = colorScheme, typography = EspeyuTypography, content = content)
+    MaterialTheme(
+        colorScheme = colorScheme,
+        typography = espeyuTypography(bodyInBuenard = booleanResource(R.bool.body_in_buenard)),
+        content = content,
+    )
 }
