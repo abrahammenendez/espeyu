@@ -28,11 +28,19 @@ private val BodyLineBreak = LineBreak.Simple.copy(wordBreak = LineBreak.WordBrea
 private val baseline = Typography()
 
 /**
- * Inter for headings and interface labels, Buenard for running text. Metrics stay as Material tuned
- * them; the display and headline styles move to SemiBold, which carries at Inter's proportions
- * where Regular reads thin next to the Buenard body.
+ * Inter for headings and interface labels, Buenard for running text, or Inter there too where the
+ * `body_in_buenard` resource says Buenard lacks the language's letters. Metrics stay as Material
+ * tuned them; the display and headline styles move to SemiBold, which carries at Inter's
+ * proportions where Regular reads thin next to the Buenard body.
  */
-internal val EspeyuTypography =
+internal fun espeyuTypography(bodyInBuenard: Boolean): Typography =
+    if (bodyInBuenard) BuenardBodyTypography else InterBodyTypography
+
+private val BuenardBodyTypography = typographyWithBody(Buenard)
+
+private val InterBodyTypography = typographyWithBody(Inter)
+
+private fun typographyWithBody(body: FontFamily) =
     Typography(
         displayLarge =
             baseline.displayLarge.copy(fontFamily = Inter, fontWeight = FontWeight.SemiBold),
@@ -49,9 +57,9 @@ internal val EspeyuTypography =
         titleLarge = baseline.titleLarge.copy(fontFamily = Inter),
         titleMedium = baseline.titleMedium.copy(fontFamily = Inter),
         titleSmall = baseline.titleSmall.copy(fontFamily = Inter),
-        bodyLarge = baseline.bodyLarge.copy(fontFamily = Buenard, lineBreak = BodyLineBreak),
-        bodyMedium = baseline.bodyMedium.copy(fontFamily = Buenard, lineBreak = BodyLineBreak),
-        bodySmall = baseline.bodySmall.copy(fontFamily = Buenard, lineBreak = BodyLineBreak),
+        bodyLarge = baseline.bodyLarge.copy(fontFamily = body, lineBreak = BodyLineBreak),
+        bodyMedium = baseline.bodyMedium.copy(fontFamily = body, lineBreak = BodyLineBreak),
+        bodySmall = baseline.bodySmall.copy(fontFamily = body, lineBreak = BodyLineBreak),
         labelLarge = baseline.labelLarge.copy(fontFamily = Inter),
         labelMedium = baseline.labelMedium.copy(fontFamily = Inter),
         labelSmall = baseline.labelSmall.copy(fontFamily = Inter),

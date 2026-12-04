@@ -11,30 +11,50 @@
 The en-US screenshots are the only source, so each one has its English caption painted
 over before the translated caption is drawn on top.
 
-usage: caption_screenshots.py [--cjk-font PATH] [LOCALE ...]
+Arabic, Hindi, and Thai need Pillow's complex text layout, which needs FriBiDi installed
+(brew install fribidi), and the fonts for scripts Inter lacks are the ones macOS ships.
+
+usage: caption_screenshots.py [--font LANGUAGE=PATH[:INDEX] ...] [LOCALE ...]
 """
 
 import argparse
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTINGS = ROOT / "app/src/main/play/listings"
 INTER = ROOT / "app/src/main/res/font/inter_variable.ttf"
-MACOS_CJK_FONT = "/System/Library/Fonts/ヒラギノ角ゴシック W6.ttc"
 
 # One caption per screenshot, in the order of 1.jpg, 2.jpg, and 3.jpg.
 CAPTIONS = {
+    "ar": ["مرآة حقيقية", "التحكم في السطوع", "ضوء حلقي"],
     "de-DE": ["Seitenrichtiger Spiegel", "Helligkeitsregelung", "Ringlicht"],
     "es-419": ["Espejo real", "Control de brillo", "Aro de luz"],
     "es-ES": ["Espejo real", "Control de brillo", "Aro de luz"],
     "fr-FR": ["Vrai miroir", "Réglage de la luminosité", "Anneau lumineux"],
+    "hi-IN": ["असली आईना", "चमक कंट्रोल", "रिंग लाइट"],
+    "id": ["Cermin asli", "Kontrol kecerahan", "Lampu cincin"],
+    "it-IT": ["Specchio reale", "Controllo luminosità", "Luce ad anello"],
     "ja-JP": ["左右反転しない鏡", "明るさの調整", "リングライト"],
-    "pl-PL": ["Prawdziwe lustro", "Regulacja jasności", "Lampa pierścieniowa"],
+    "ko-KR": ["좌우 반전 없는 거울", "밝기 조절", "링 라이트"],
     "pt-BR": ["Espelho real", "Controle de brilho", "Anel de luz"],
+    "ru-RU": ["Настоящее зеркало", "Регулировка яркости", "Кольцевая лампа"],
+    "th": ["กระจกไม่กลับด้าน", "ปรับความสว่าง", "ไฟวงแหวน"],
+    "tr-TR": ["Gerçek ayna", "Parlaklık kontrolü", "Halka ışık"],
+    "vi": ["Gương thật", "Điều chỉnh độ sáng", "Đèn vòng"],
 }
+
+# The semibold of each macOS system font, at the size that matches Inter's visual weight.
+SYSTEM_FONTS = {
+    "ar": ("/System/Library/Fonts/GeezaPro.ttc", 1, 70),
+    "hi": ("/System/Library/Fonts/Kohinoor.ttc", 2, 72),
+    "ja": ("/System/Library/Fonts/ヒラギノ角ゴシック W6.ttc", 0, 66),
+    "ko": ("/System/Library/Fonts/AppleSDGothicNeo.ttc", 4, 70),
+    "th": ("/System/Library/Fonts/Supplemental/SukhumvitSet.ttc", 4, 72),
+}
+COMPLEX_SCRIPTS = {"ar", "hi", "th"}
 
 # Measured from the en-US screenshots, so a new caption sits exactly where the old ones do.
 PILL_COLOUR = (31, 32, 36)
@@ -43,14 +63,15 @@ CENTRE_X = 610
 INK_BOTTOM = 1499
 PAD_X, PAD_TOP, PAD_BOTTOM = 48, 30, 31
 INTER_SIZE, INTER_OPTICAL_SIZE, INTER_WEIGHT = 76, 32, 600
-CJK_SIZE = 66
 
 SUPERSAMPLING = 4
 
 
-def caption_font(locale: str, cjk_font: str) -> ImageFont.FreeTypeFont:
-    if locale.startswith("ja"):
-        return ImageFont.truetype(cjk_font, CJK_SIZE * SUPERSAMPLING)
+def caption_font(locale: str, fonts: dict[str, tuple[str, int, int]]) -> ImageFont.FreeTypeFont:
+    language = locale.split("-")[0]
+    if language in fonts:
+        path, index, size = fonts[language]
+        return ImageFont.truetype(path, size * SUPERSAMPLING, index=index)
     font = ImageFont.truetype(str(INTER), INTER_SIZE * SUPERSAMPLING)
     font.set_variation_by_axes([INTER_OPTICAL_SIZE, INTER_WEIGHT])
     return font
@@ -130,14 +151,32 @@ def draw_caption(image: Image.Image, text: str, font: ImageFont.FreeTypeFont) ->
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("locales", nargs="*", help=f"default: all of {', '.join(CAPTIONS)}")
-    parser.add_argument("--cjk-font", default=MACOS_CJK_FONT, help="a font with Japanese glyphs")
+    parser.add_argument(
+        "--font",
+        action="append",
+        default=[],
+        metavar="LANGUAGE=PATH[:INDEX]",
+        help="a font for one language, in place of the macOS one",
+    )
     args = parser.parse_args()
     unknown = set(args.locales) - CAPTIONS.keys()
     if unknown:
         parser.error(f"no captions for {', '.join(sorted(unknown))}")
 
-    for locale in args.locales or CAPTIONS:
-        font = caption_font(locale, args.cjk_font)
+    fonts = dict(SYSTEM_FONTS)
+    for option in args.font:
+        language, _, path = option.partition("=")
+        stem, _, index = path.rpartition(":")
+        path, index = (stem, int(index)) if index.isdigit() else (path, 0)
+        fonts[language] = (path, index, SYSTEM_FONTS.get(language, ("", 0, 70))[2])
+
+    locales = args.locales or list(CAPTIONS)
+    needs_layout = {locale for locale in locales if locale.split("-")[0] in COMPLEX_SCRIPTS}
+    if needs_layout and not features.check("raqm"):
+        parser.error(f"{', '.join(sorted(needs_layout))} need FriBiDi: brew install fribidi")
+
+    for locale in locales:
+        font = caption_font(locale, fonts)
         target = LISTINGS / locale / "graphics/phone-screenshots"
         target.mkdir(parents=True, exist_ok=True)
         for number, text in enumerate(CAPTIONS[locale], start=1):

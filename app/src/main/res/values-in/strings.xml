@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">Tampilkan gambar asli</string>
+    <string name="action_show_mirrored_view">Tampilkan gambar cermin</string>
+    <string name="action_switch_lens">Ganti kamera</string>
+    <string name="action_freeze">Bekukan gambar</string>
+    <string name="action_unfreeze">Lanjutkan gambar langsung</string>
+    <string name="action_turn_brightness_on">Atur sendiri kecerahan layar</string>
+    <string name="action_turn_brightness_off">Pulihkan kecerahan sistem</string>
+    <string name="action_turn_ring_light_on">Nyalakan lampu cincin</string>
+    <string name="action_turn_ring_light_off">Matikan lampu cincin</string>
+
+    <string name="action_about">Tentang Espeyu</string>
+
+    <string name="slider_brightness">Kecerahan layar</string>
+    <string name="slider_warmth">Kehangatan lampu cincin</string>
+
+    <string name="about_summary">Cermin asli layar penuh yang modern dan menjaga privasi. Gratis, tanpa iklan, dan sumber terbuka.</string>
+    <string name="about_version">Versi: %1$s</string>
+    <string name="about_author">Pembuat: Abraham Menéndez</string>
+    <string name="about_license">Lisensi: AGPL-3.0-or-later, dengan AndroidX, Kotlin, dan Material Symbols di bawah Apache-2.0, serta Inter dan Buenard di bawah OFL-1.1.</string>
+    <string name="about_source">Kode sumber/Laporan masalah:</string>
+    <string name="about_privacy_policy">Kebijakan privasi:</string>
+    <string name="about_close">Tutup</string>
+
+    <string name="permission_rationale">Espeyu memerlukan akses ke kamera Anda. Tidak ada yang direkam, disimpan, atau dikirim ke mana pun.</string>
+    <string name="permission_grant">Izinkan kamera</string>
+    <string name="permission_denied">Espeyu tidak dapat berfungsi tanpa akses kamera. Anda dapat mengizinkannya di setelan sistem.</string>
+    <string name="permission_open_settings">Buka setelan</string>
+</resources>
