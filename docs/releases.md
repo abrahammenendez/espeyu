@@ -48,6 +48,22 @@ has its own icon or feature graphic, so Play shows the English ones. Play
 documents no fallback from one Spanish listing to the other, so a change to one
 goes into both. Release notes stay English only.
 
+Two scripts make the translated screenshots, and each lists its Python packages
+at the top, so `uv run` installs them.
+[`caption_screenshots.py`](../scripts/caption_screenshots.py) holds the
+captions of screenshots 1 to 3 and draws each one over the English caption.
+[`capture_screenshots.py`](../scripts/capture_screenshots.py) takes screenshot
+4, the camera prompt, from an emulator with the debug build installed, in every
+listing's language, English included. With `--walkthrough DIR` it also saves
+the denied prompt and the about dialog with the text on each, which is how a
+translation gets checked on a real screen.
+
+```sh
+uv run scripts/caption_screenshots.py de-DE  # or no locale, for all of them
+./gradlew installDebug
+uv run scripts/capture_screenshots.py --walkthrough /tmp/espeyu-walkthrough
+```
+
 The default language and the contact details sit together in `play/`, because
 Play replaces them as one: a detail missing from the repository is blanked.
 
