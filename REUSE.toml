@@ -24,6 +24,26 @@ SPDX-FileCopyrightText = "2026 Abraham Menéndez"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
 
 [[annotations]]
+path = ["scripts/assets/play-screenshots/*.png"]
+SPDX-FileCopyrightText = "2026 Abraham Menéndez"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = ["scripts/assets/play-screenshots/portrait.jpg"]
+SPDX-FileCopyrightText = "Anna Alexes"
+SPDX-License-Identifier = "LicenseRef-Pexels"
+
+[[annotations]]
+path = [
+    "app/src/main/play/listings/*/graphics/phone-screenshots/1.jpg",
+    "app/src/main/play/listings/*/graphics/phone-screenshots/2.jpg",
+    "app/src/main/play/listings/*/graphics/phone-screenshots/3.jpg",
+]
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Abraham Menéndez", "Anna Alexes"]
+SPDX-License-Identifier = "AGPL-3.0-or-later AND LicenseRef-Pexels"
+
+[[annotations]]
 path = ["gradle/wrapper/**", "gradlew", "gradlew.bat"]
 SPDX-FileCopyrightText = "Gradle Inc."
 SPDX-License-Identifier = "Apache-2.0"

@@ -52,11 +52,15 @@ has its own icon or feature graphic, so Play shows the English ones. Play
 documents no fallback from one Spanish listing to the other, so a change to one
 goes into both. Release notes stay English only.
 
-Two scripts make the translated screenshots, and each lists its Python packages
+Two scripts make the screenshots, and each lists its Python packages
 at the top, so `uv run` installs them. Arabic, Hindi, and Thai captions also need
 FriBiDi (`brew install fribidi`) for Pillow to join and order their letters.
 [`caption_screenshots.py`](../scripts/caption_screenshots.py) holds the
-captions of screenshots 1 to 3 and draws each one over the English caption.
+captions of screenshots 1 to 3 and composes them from the portrait and controls
+in `scripts/assets/play-screenshots/`, including English. The portrait is by
+[Anna Alexes on Pexels](https://www.pexels.com/photo/female-touching-long-hair-while-standing-in-room-7682976/),
+used under the [Pexels licence](../LICENSES/LicenseRef-Pexels.txt). The brightness
+and ring light comparisons are illustrations of the features.
 [`capture_screenshots.py`](../scripts/capture_screenshots.py) takes screenshot
 4, the camera prompt, from an emulator with the debug build installed, in every
 listing's language, English included. With `--walkthrough DIR` it also saves
