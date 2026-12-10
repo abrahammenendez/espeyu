@@ -22,7 +22,7 @@
     <string name="about_summary">Cermin asli layar penuh yang modern dan menjaga privasi. Gratis, tanpa iklan, dan sumber terbuka.</string>
     <string name="about_version">Versi: %1$s</string>
     <string name="about_author">Pembuat: Abraham Menéndez</string>
-    <string name="about_license">Lisensi: AGPL-3.0-or-later, dengan AndroidX, Kotlin, dan Material Symbols di bawah Apache-2.0, serta Inter dan Buenard di bawah OFL-1.1.</string>
+    <string name="about_license">Lisensi: AGPL-3.0-or-later, dengan AndroidX, Kotlin, dan Material Symbols di bawah Apache-2.0, serta Inter dan IBM Plex Mono di bawah OFL-1.1.</string>
     <string name="about_source">Kode sumber/Laporan masalah:</string>
     <string name="about_privacy_policy">Kebijakan privasi:</string>
     <string name="about_close">Tutup</string>

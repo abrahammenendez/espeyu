@@ -52,7 +52,7 @@ has its own icon or feature graphic, so Play shows the English ones. Play
 documents no fallback from one Spanish listing to the other, so a change to one
 goes into both. Release notes stay English only.
 
-Two scripts make the screenshots, and each lists its Python packages
+Three scripts make the graphics, and each lists its Python packages
 at the top, so `uv run` installs them. Arabic, Hindi, and Thai captions also need
 FriBiDi (`brew install fribidi`) for Pillow to join and order their letters.
 [`caption_screenshots.py`](../scripts/caption_screenshots.py) holds the
@@ -66,8 +66,11 @@ ring light, and zoom comparisons are illustrations of the features.
 listing's language, English included. With `--walkthrough DIR` it also saves
 the denied prompt and the about dialog with the text on each, which is how a
 translation gets checked on a real screen.
+[`draw_feature_graphic.py`](../scripts/draw_feature_graphic.py) draws the feature
+graphic in the app's fonts.
 
 ```sh
+uv run scripts/draw_feature_graphic.py
 uv run scripts/caption_screenshots.py de-DE  # or no locale, for all of them
 ./gradlew installDebug
 uv run scripts/capture_screenshots.py --walkthrough /tmp/espeyu-walkthrough

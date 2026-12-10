@@ -22,7 +22,7 @@
     <string name="about_summary">กระจกจริงแบบเต็มจอที่ทันสมัยและให้ความสำคัญกับความเป็นส่วนตัว ใช้ฟรี ไม่มีโฆษณา และเป็นโอเพนซอร์ส</string>
     <string name="about_version">เวอร์ชัน: %1$s</string>
     <string name="about_author">ผู้พัฒนา: Abraham Menéndez</string>
-    <string name="about_license">สัญญาอนุญาต: AGPL-3.0-or-later โดย AndroidX, Kotlin และ Material Symbols ใช้ Apache-2.0 ส่วน Inter และ Buenard ใช้ OFL-1.1</string>
+    <string name="about_license">สัญญาอนุญาต: AGPL-3.0-or-later โดย AndroidX, Kotlin และ Material Symbols ใช้ Apache-2.0 ส่วน Inter และ IBM Plex Mono ใช้ OFL-1.1</string>
     <string name="about_source">ซอร์สโค้ด/แจ้งปัญหา:</string>
     <string name="about_privacy_policy">นโยบายความเป็นส่วนตัว:</string>
     <string name="about_close">ปิด</string>

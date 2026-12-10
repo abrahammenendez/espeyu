@@ -22,7 +22,7 @@
     <string name="about_summary">مرآة حقيقية بملء الشاشة، عصرية وتحترم خصوصيتك. مجانية وبلا إعلانات ومفتوحة المصدر.</string>
     <string name="about_version">الإصدار: %1$s</string>
     <string name="about_author">المطوّر: Abraham Menéndez</string>
-    <string name="about_license">التراخيص: AGPL-3.0-or-later، مع AndroidX وKotlin وMaterial Symbols بموجب Apache-2.0، وInter وBuenard بموجب OFL-1.1.</string>
+    <string name="about_license">التراخيص: AGPL-3.0-or-later، مع AndroidX وKotlin وMaterial Symbols بموجب Apache-2.0، وInter وIBM Plex Mono بموجب OFL-1.1.</string>
     <string name="about_source">الشيفرة المصدرية/الإبلاغ عن المشكلات:</string>
     <string name="about_privacy_policy">سياسة الخصوصية:</string>
     <string name="about_close">إغلاق</string>

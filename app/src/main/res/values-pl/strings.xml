@@ -22,7 +22,7 @@
     <string name="about_summary">Nowoczesne prawdziwe lustro na pełnym ekranie, które szanuje prywatność. Za darmo, bez reklam, z otwartym kodem źródłowym.</string>
     <string name="about_version">Wersja: %1$s</string>
     <string name="about_author">Autor: Abraham Menéndez</string>
-    <string name="about_license">Licencje: AGPL-3.0-or-later, a także Apache-2.0 dla AndroidX, Kotlina i Material Symbols oraz OFL-1.1 dla fontów Inter i Buenard.</string>
+    <string name="about_license">Licencje: AGPL-3.0-or-later, a także Apache-2.0 dla AndroidX, Kotlina i Material Symbols oraz OFL-1.1 dla fontów Inter i IBM Plex Mono.</string>
     <string name="about_source">Kod źródłowy/Zgłoszenia:</string>
     <string name="about_privacy_policy">Polityka prywatności:</string>
     <string name="about_close">Zamknij</string>

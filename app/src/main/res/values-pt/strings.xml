@@ -23,7 +23,7 @@
     <string name="about_summary">Um espelho real em tela cheia, moderno e privado. Gratuito, sem anúncios e de código aberto.</string>
     <string name="about_version">Versão: %1$s</string>
     <string name="about_author">Autor: Abraham Menéndez</string>
-    <string name="about_license">Licenças: AGPL-3.0-or-later, com AndroidX, Kotlin e Material Symbols sob Apache-2.0, e Inter e Buenard sob OFL-1.1.</string>
+    <string name="about_license">Licenças: AGPL-3.0-or-later, com AndroidX, Kotlin e Material Symbols sob Apache-2.0, e Inter e IBM Plex Mono sob OFL-1.1.</string>
     <string name="about_source">Código-fonte/Problemas:</string>
     <string name="about_privacy_policy">Política de privacidade:</string>
     <string name="about_close">Fechar</string>
