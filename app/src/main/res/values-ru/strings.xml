@@ -22,7 +22,7 @@
     <string name="about_summary">Современное полноэкранное зеркало, которое не переворачивает изображение и бережёт вашу приватность. Бесплатно, без рекламы, с открытым кодом.</string>
     <string name="about_version">Версия: %1$s</string>
     <string name="about_author">Автор: Abraham Menéndez</string>
-    <string name="about_license">Лицензии: AGPL-3.0-or-later, а также Apache-2.0 для AndroidX, Kotlin и Material Symbols и OFL-1.1 для Inter и Buenard.</string>
+    <string name="about_license">Лицензии: AGPL-3.0-or-later, а также Apache-2.0 для AndroidX, Kotlin и Material Symbols и OFL-1.1 для Inter и IBM Plex Mono.</string>
     <string name="about_source">Исходный код/Сообщить о проблеме:</string>
     <string name="about_privacy_policy">Политика конфиденциальности:</string>
     <string name="about_close">Закрыть</string>

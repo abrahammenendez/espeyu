@@ -22,7 +22,7 @@
     <string name="about_summary">Gương thật toàn màn hình, hiện đại và tôn trọng quyền riêng tư. Miễn phí, không quảng cáo, mã nguồn mở.</string>
     <string name="about_version">Phiên bản: %1$s</string>
     <string name="about_author">Tác giả: Abraham Menéndez</string>
-    <string name="about_license">Giấy phép: AGPL-3.0-or-later, cùng AndroidX, Kotlin và Material Symbols theo Apache-2.0, Inter và Buenard theo OFL-1.1.</string>
+    <string name="about_license">Giấy phép: AGPL-3.0-or-later, cùng AndroidX, Kotlin và Material Symbols theo Apache-2.0, Inter và IBM Plex Mono theo OFL-1.1.</string>
     <string name="about_source">Mã nguồn/Báo lỗi:</string>
     <string name="about_privacy_policy">Chính sách quyền riêng tư:</string>
     <string name="about_close">Đóng</string>

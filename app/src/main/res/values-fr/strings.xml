@@ -22,7 +22,7 @@
     <string name="about_summary">Un vrai miroir plein écran, moderne et respectueux de votre vie privée. Gratuit, sans publicité et open source.</string>
     <string name="about_version">Version : %1$s</string>
     <string name="about_author">Auteur : Abraham Menéndez</string>
-    <string name="about_license">Licences : AGPL-3.0-or-later, avec AndroidX, Kotlin et Material Symbols sous Apache-2.0, et Inter et Buenard sous OFL-1.1.</string>
+    <string name="about_license">Licences : AGPL-3.0-or-later, avec AndroidX, Kotlin et Material Symbols sous Apache-2.0, et Inter et IBM Plex Mono sous OFL-1.1.</string>
     <string name="about_source">Code source/Signalements :</string>
     <string name="about_privacy_policy">Politique de confidentialité :</string>
     <string name="about_close">Fermer</string>

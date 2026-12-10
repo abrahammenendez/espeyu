@@ -22,7 +22,7 @@
     <string name="about_summary">Ein moderner, seitenrichtiger Spiegel im Vollbild, der deine Privatsphäre respektiert. Kostenlos, ohne Werbung, Open Source.</string>
     <string name="about_version">Version: %1$s</string>
     <string name="about_author">Autor: Abraham Menéndez</string>
-    <string name="about_license">Lizenzen: AGPL-3.0-or-later, dazu AndroidX, Kotlin und Material Symbols unter Apache-2.0 sowie Inter und Buenard unter OFL-1.1.</string>
+    <string name="about_license">Lizenzen: AGPL-3.0-or-later, dazu AndroidX, Kotlin und Material Symbols unter Apache-2.0 sowie Inter und IBM Plex Mono unter OFL-1.1.</string>
     <string name="about_source">Quellcode/Fehlerberichte:</string>
     <string name="about_privacy_policy">Datenschutzerklärung:</string>
     <string name="about_close">Schließen</string>

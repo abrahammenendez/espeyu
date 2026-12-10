@@ -22,7 +22,7 @@
     <string name="about_summary">不左右反轉的全螢幕鏡子，現代且重視隱私。免費、無廣告、開放原始碼。</string>
     <string name="about_version">版本：%1$s</string>
     <string name="about_author">作者：Abraham Menéndez</string>
-    <string name="about_license">授權：AGPL-3.0-or-later。AndroidX、Kotlin 和 Material Symbols 採用 Apache-2.0，Inter 和 Buenard 採用 OFL-1.1。</string>
+    <string name="about_license">授權：AGPL-3.0-or-later。AndroidX、Kotlin 和 Material Symbols 採用 Apache-2.0，Inter 和 IBM Plex Mono 採用 OFL-1.1。</string>
     <string name="about_source">原始碼／問題回報：</string>
     <string name="about_privacy_policy">隱私權政策：</string>
     <string name="about_close">關閉</string>

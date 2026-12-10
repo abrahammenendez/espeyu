@@ -22,7 +22,7 @@
     <string name="about_summary">좌우가 바뀌지 않는 모던한 전체 화면 거울. 개인정보를 지키며, 무료이고 광고 없는 오픈소스 앱입니다.</string>
     <string name="about_version">버전: %1$s</string>
     <string name="about_author">개발자: Abraham Menéndez</string>
-    <string name="about_license">라이선스: AGPL-3.0-or-later. AndroidX, Kotlin, Material Symbols는 Apache-2.0, Inter와 Buenard는 OFL-1.1입니다.</string>
+    <string name="about_license">라이선스: AGPL-3.0-or-later. AndroidX, Kotlin, Material Symbols는 Apache-2.0, Inter와 IBM Plex Mono는 OFL-1.1입니다.</string>
     <string name="about_source">소스 코드/문제 신고:</string>
     <string name="about_privacy_policy">개인정보처리방침:</string>
     <string name="about_close">닫기</string>

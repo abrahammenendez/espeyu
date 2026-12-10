@@ -22,7 +22,7 @@
     <string name="about_summary">左右反転しない、全画面のモダンな鏡アプリ。プライバシー重視で、無料・広告なし・オープンソースです。</string>
     <string name="about_version">バージョン：%1$s</string>
     <string name="about_author">作者：Abraham Menéndez</string>
-    <string name="about_license">ライセンス：AGPL-3.0-or-later。AndroidX、Kotlin、Material Symbols は Apache-2.0、Inter と Buenard は OFL-1.1 です。</string>
+    <string name="about_license">ライセンス：AGPL-3.0-or-later。AndroidX、Kotlin、Material Symbols は Apache-2.0、Inter と IBM Plex Mono は OFL-1.1 です。</string>
     <string name="about_source">ソースコード／問題の報告：</string>
     <string name="about_privacy_policy">プライバシーポリシー：</string>
     <string name="about_close">閉じる</string>

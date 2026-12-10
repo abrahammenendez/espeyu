@@ -22,7 +22,7 @@
     <string name="about_summary">Modern, gizliliğe önem veren, tam ekran gerçek ayna. Ücretsiz, reklamsız ve açık kaynak.</string>
     <string name="about_version">Sürüm: %1$s</string>
     <string name="about_author">Geliştirici: Abraham Menéndez</string>
-    <string name="about_license">Lisanslar: AGPL-3.0-or-later; AndroidX, Kotlin ve Material Symbols için Apache-2.0, Inter ve Buenard için OFL-1.1.</string>
+    <string name="about_license">Lisanslar: AGPL-3.0-or-later; AndroidX, Kotlin ve Material Symbols için Apache-2.0, Inter ve IBM Plex Mono için OFL-1.1.</string>
     <string name="about_source">Kaynak kodu/Sorun bildir:</string>
     <string name="about_privacy_policy">Gizlilik politikası:</string>
     <string name="about_close">Kapat</string>
