@@ -6,7 +6,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["pillow==13.0.0"]
 # ///
-"""Writes Play screenshots 1 to 3 for every listing, with its translated caption.
+"""Writes Play screenshots 1 to 4 for every listing, with its translated caption.
 
 The portrait and transparent controls in assets/play-screenshots are the source.
 
@@ -26,33 +26,47 @@ LISTINGS = ROOT / "app/src/main/play/listings"
 INTER = ROOT / "app/src/main/res/font/inter_variable.ttf"
 ASSETS = Path(__file__).resolve().parent / "assets/play-screenshots"
 
-# One caption per screenshot, in the order of 1.jpg, 2.jpg, and 3.jpg.
+# One caption per screenshot, in the order of 1.jpg, 2.jpg, 3.jpg, and 4.jpg.
 CAPTIONS = {
-    "en-US": ["True mirror view", "Brightness control", "Ring light"],
-    "ar": ["مرآة حقيقية", "التحكم في السطوع", "ضوء حلقي"],
-    "de-DE": ["Seitenrichtiger Spiegel", "Helligkeitsregelung", "Ringlicht"],
-    "es-419": ["Espejo real", "Control de brillo", "Aro de luz"],
-    "es-ES": ["Espejo real", "Control de brillo", "Aro de luz"],
-    "fr-FR": ["Vrai miroir", "Réglage de la luminosité", "Anneau lumineux"],
-    "hi-IN": ["असली आईना", "चमक कंट्रोल", "रिंग लाइट"],
-    "id": ["Cermin asli", "Kontrol kecerahan", "Lampu cincin"],
-    "it-IT": ["Specchio reale", "Controllo luminosità", "Luce ad anello"],
-    "ja-JP": ["左右反転しない鏡", "明るさの調整", "リングライト"],
-    "ko-KR": ["좌우 반전 없는 거울", "밝기 조절", "링 라이트"],
-    "pt-BR": ["Espelho real", "Controle de brilho", "Anel de luz"],
-    "ru-RU": ["Настоящее зеркало", "Регулировка яркости", "Кольцевая лампа"],
-    "th": ["กระจกไม่กลับด้าน", "ปรับความสว่าง", "ไฟวงแหวน"],
-    "tr-TR": ["Gerçek ayna", "Parlaklık kontrolü", "Halka ışık"],
-    "vi": ["Gương thật", "Điều chỉnh độ sáng", "Đèn vòng"],
+    "en-US": ["True mirror view", "Brightness control", "Ring light", "Pinch to zoom"],
+    "ar": ["مرآة حقيقية", "التحكم في السطوع", "ضوء حلقي", "باعد بين إصبعيك للتكبير"],
+    "de-DE": [
+        "Seitenrichtiger Spiegel",
+        "Helligkeitsregelung",
+        "Ringlicht",
+        "Mit zwei Fingern zoomen",
+    ],
+    "es-419": ["Espejo real", "Control de brillo", "Aro de luz", "Pellizca para hacer zoom"],
+    "es-ES": ["Espejo real", "Control de brillo", "Aro de luz", "Pellizca para hacer zoom"],
+    "fr-FR": ["Vrai miroir", "Réglage de la luminosité", "Anneau lumineux", "Pincez pour zoomer"],
+    "hi-IN": ["असली आईना", "चमक कंट्रोल", "रिंग लाइट", "दो उंगलियों से ज़ूम"],
+    "id": ["Cermin asli", "Kontrol kecerahan", "Ring light", "Cubit untuk zoom"],
+    "it-IT": ["Specchio reale", "Controllo luminosità", "Luce ad anello", "Pizzica per lo zoom"],
+    "ja-JP": ["左右反転しない鏡", "明るさの調整", "リングライト", "ピンチでズーム"],
+    "ko-KR": ["좌우 반전 없는 거울", "밝기 조절", "링 라이트", "두 손가락으로 확대"],
+    "pl-PL": [
+        "Prawdziwe lustro",
+        "Regulacja jasności",
+        "Lampa pierścieniowa",
+        "Powiększanie dwoma palcami",
+    ],
+    "pt-BR": ["Espelho real", "Controle de brilho", "Ring light", "Zoom com dois dedos"],
+    "ru-RU": ["Настоящее зеркало", "Регулировка яркости", "Кольцевая лампа", "Зум двумя пальцами"],
+    "th": ["กระจกไม่กลับด้าน", "ปรับความสว่าง", "ไฟวงแหวน", "ใช้สองนิ้วถ่างเพื่อซูม"],
+    "tr-TR": ["Gerçek ayna", "Parlaklık kontrolü", "Halka ışık", "İki parmakla yakınlaştır"],
+    "vi": ["Gương thật", "Điều chỉnh độ sáng", "Đèn vòng", "Thu phóng bằng hai ngón"],
+    "zh-TW": ["不左右反轉的鏡子", "螢幕亮度調整", "環形燈", "雙指縮放"],
 }
 
-# The semibold of each macOS system font, at the size that matches Inter's visual weight.
+# The semibold, or the nearest weight, of each macOS system font, at the size that matches
+# Inter's visual weight.
 SYSTEM_FONTS = {
     "ar": ("/System/Library/Fonts/GeezaPro.ttc", 1, 70),
     "hi": ("/System/Library/Fonts/Kohinoor.ttc", 2, 72),
     "ja": ("/System/Library/Fonts/ヒラギノ角ゴシック W6.ttc", 0, 66),
     "ko": ("/System/Library/Fonts/AppleSDGothicNeo.ttc", 4, 70),
     "th": ("/System/Library/Fonts/Supplemental/SukhumvitSet.ttc", 4, 72),
+    "zh": ("/System/Library/Fonts/STHeiti Medium.ttc", 0, 66),
 }
 COMPLEX_SCRIPTS = {"ar", "hi", "th"}
 
@@ -83,9 +97,11 @@ def screenshot_bases() -> list[Image.Image]:
     pane = ImageOps.fit(portrait, (605, size[1]), Image.Resampling.LANCZOS, centering=(0.52, 0.5))
     mirrored = ImageOps.mirror(pane)
     images = []
-    for number, controls in enumerate(["controls", "brightness-controls", "ring-light-controls"]):
+    controls_by_number = ["controls", "brightness-controls", "ring-light-controls", "controls"]
+    for number, controls in enumerate(controls_by_number):
         image = Image.new("RGB", size, "white")
-        left = mirrored if number == 0 else ImageEnhance.Brightness(mirrored).enhance(0.7)
+        dimmed = number in (1, 2)
+        left = ImageEnhance.Brightness(mirrored).enhance(0.7) if dimmed else mirrored
         image.paste(left, (0, 0))
         if number == 2:
             ring_colour = (255, 167, 87)
@@ -111,6 +127,15 @@ def screenshot_bases() -> list[Image.Image]:
             )
             mask = mask.resize((932, 1881), Image.Resampling.LANCZOS).crop((471, 0, 932, 1881))
             image.paste(right, (615, 144), mask)
+        elif number == 3:
+            # The crop is centred low enough that the whole face stays above the caption.
+            zoom = 2.2
+            shown_width = portrait.height * pane.width / pane.height
+            crop_width, crop_height = shown_width / zoom, portrait.height / zoom
+            crop_left = (portrait.width - shown_width) * 0.52 + shown_width * 0.62 - crop_width / 2
+            crop_top = portrait.height * 0.45 - crop_height / 2
+            box = (crop_left, crop_top, crop_left + crop_width, crop_top + crop_height)
+            image.paste(portrait.resize(pane.size, Image.Resampling.LANCZOS, box=box), (615, 0))
         else:
             right = pane if number == 0 else ImageEnhance.Brightness(pane).enhance(1.1)
             image.paste(right, (615, 0))

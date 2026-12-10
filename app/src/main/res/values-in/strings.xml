@@ -11,13 +11,13 @@
     <string name="action_unfreeze">Lanjutkan gambar langsung</string>
     <string name="action_turn_brightness_on">Atur sendiri kecerahan layar</string>
     <string name="action_turn_brightness_off">Pulihkan kecerahan sistem</string>
-    <string name="action_turn_ring_light_on">Nyalakan lampu cincin</string>
-    <string name="action_turn_ring_light_off">Matikan lampu cincin</string>
+    <string name="action_turn_ring_light_on">Nyalakan ring light</string>
+    <string name="action_turn_ring_light_off">Matikan ring light</string>
 
     <string name="action_about">Tentang Espeyu</string>
 
     <string name="slider_brightness">Kecerahan layar</string>
-    <string name="slider_warmth">Kehangatan lampu cincin</string>
+    <string name="slider_warmth">Kehangatan ring light</string>
 
     <string name="about_summary">Cermin asli layar penuh yang modern dan menjaga privasi. Gratis, tanpa iklan, dan sumber terbuka.</string>
     <string name="about_version">Versi: %1$s</string>

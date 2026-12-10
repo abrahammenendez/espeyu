@@ -63,6 +63,12 @@ android {
         compose = true
     }
 
+    // Android 13 and later let someone run an app in a language other than the phone's,
+    // but list only the apps that declare which languages they have.
+    androidResources {
+        generateLocaleConfig = true
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

@@ -1,4 +1,4 @@
-Cermin layar penuh yang secara default menampilkan gambar asli Anda, lengkap dengan fitur bekukan gambar, zoom, pengaturan kecerahan, dan lampu cincin di layar.
+Cermin layar penuh yang secara default menampilkan gambar asli Anda, lengkap dengan fitur bekukan gambar, zoom, pengaturan kecerahan, dan ring light di layar.
 
 Kamera depan ponsel menampilkan Anda terbalik, seperti cermin. Padahal tidak ada orang yang melihat Anda seperti itu. Dengan Espeyu, Anda bisa melihat diri sendiri seperti orang lain melihat Anda, dan tampilan cermin tetap tersedia kapan pun Anda butuhkan.
 
@@ -9,7 +9,7 @@ Fitur:
 * Bekukan gambar untuk melihatnya dengan teliti tanpa harus diam di tempat.
 * Cubit untuk zoom.
 * Atur kecerahan layar tanpa mengubah setelan ponsel.
-* Terangi wajah dengan lampu cincin di tepi layar, dari cahaya siang hingga cahaya hangat.
+* Terangi wajah dengan ring light di tepi layar, dari cahaya siang hingga cahaya hangat.
 * Gunakan dalam posisi tegak atau menyamping.
 
 Espeyu hanya meminta akses kamera. Aplikasi ini tidak bisa terhubung ke internet, jadi apa pun yang Anda lakukan di dalamnya tidak pernah keluar dari ponsel Anda.

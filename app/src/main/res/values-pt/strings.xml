@@ -12,13 +12,13 @@
     <string name="action_unfreeze">Descongelar a imagem</string>
     <string name="action_turn_brightness_on">Controlar o brilho da tela</string>
     <string name="action_turn_brightness_off">Restaurar o brilho do sistema</string>
-    <string name="action_turn_ring_light_on">Ligar o anel de luz</string>
-    <string name="action_turn_ring_light_off">Desligar o anel de luz</string>
+    <string name="action_turn_ring_light_on">Ligar o ring light</string>
+    <string name="action_turn_ring_light_off">Desligar o ring light</string>
 
     <string name="action_about">Sobre o Espeyu</string>
 
     <string name="slider_brightness">Brilho da tela</string>
-    <string name="slider_warmth">Tom do anel de luz</string>
+    <string name="slider_warmth">Tom do ring light</string>
 
     <string name="about_summary">Um espelho real em tela cheia, moderno e privado. Gratuito, sem anúncios e de código aberto.</string>
     <string name="about_version">Versão: %1$s</string>
