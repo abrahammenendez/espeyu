@@ -38,6 +38,7 @@ path = [
     "app/src/main/play/listings/*/graphics/phone-screenshots/1.jpg",
     "app/src/main/play/listings/*/graphics/phone-screenshots/2.jpg",
     "app/src/main/play/listings/*/graphics/phone-screenshots/3.jpg",
+    "app/src/main/play/listings/*/graphics/phone-screenshots/4.jpg",
 ]
 precedence = "override"
 SPDX-FileCopyrightText = ["2026 Abraham Menéndez", "Anna Alexes"]

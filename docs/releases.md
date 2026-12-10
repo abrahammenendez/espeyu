@@ -56,13 +56,13 @@ Two scripts make the screenshots, and each lists its Python packages
 at the top, so `uv run` installs them. Arabic, Hindi, and Thai captions also need
 FriBiDi (`brew install fribidi`) for Pillow to join and order their letters.
 [`caption_screenshots.py`](../scripts/caption_screenshots.py) holds the
-captions of screenshots 1 to 3 and composes them from the portrait and controls
+captions of screenshots 1 to 4 and composes them from the portrait and controls
 in `scripts/assets/play-screenshots/`, including English. The portrait is by
 [Anna Alexes on Pexels](https://www.pexels.com/photo/female-touching-long-hair-while-standing-in-room-7682976/),
-used under the [Pexels licence](../LICENSES/LicenseRef-Pexels.txt). The brightness
-and ring light comparisons are illustrations of the features.
+used under the [Pexels licence](../LICENSES/LicenseRef-Pexels.txt). The brightness,
+ring light, and zoom comparisons are illustrations of the features.
 [`capture_screenshots.py`](../scripts/capture_screenshots.py) takes screenshot
-4, the camera prompt, from an emulator with the debug build installed, in every
+5, the camera prompt, from an emulator with the debug build installed, in every
 listing's language, English included. With `--walkthrough DIR` it also saves
 the denied prompt and the about dialog with the text on each, which is how a
 translation gets checked on a real screen.
