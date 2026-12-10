@@ -9,7 +9,7 @@
     <string name="action_switch_lens">Cambia fotocamera</string>
     <string name="action_freeze">Blocca l’immagine</string>
     <string name="action_unfreeze">Sblocca l’immagine</string>
-    <string name="action_turn_brightness_on">Imposta tu la luminosità dello schermo</string>
+    <string name="action_turn_brightness_on">Regola manualmente la luminosità dello schermo</string>
     <string name="action_turn_brightness_off">Ripristina la luminosità di sistema</string>
     <string name="action_turn_ring_light_on">Accendi la luce ad anello</string>
     <string name="action_turn_ring_light_off">Spegni la luce ad anello</string>
@@ -28,7 +28,7 @@
     <string name="about_close">Chiudi</string>
 
     <string name="permission_rationale">Espeyu ha bisogno di accedere alla fotocamera. Niente viene registrato, salvato o inviato da nessuna parte.</string>
-    <string name="permission_grant">Consenti la fotocamera</string>
+    <string name="permission_grant">Consenti l’accesso alla fotocamera</string>
     <string name="permission_denied">Espeyu non può funzionare senza accesso alla fotocamera. Puoi consentirlo nelle impostazioni di sistema.</string>
     <string name="permission_open_settings">Apri impostazioni</string>
 </resources>

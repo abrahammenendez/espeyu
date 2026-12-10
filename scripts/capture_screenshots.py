@@ -6,7 +6,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["pillow==13.0.0"]
 # ///
-"""Writes Play screenshot 4, the camera prompt, for every listing from a running emulator.
+"""Writes Play screenshot 5, the camera prompt, for every listing from a running emulator.
 
 With --walkthrough, it also saves the denied prompt and the about dialog, with the text on each
 screen, for checking a translation on a real screen. The controls are left out: they show icons
@@ -147,10 +147,10 @@ def main() -> None:
     try:
         for locale in args.locales or listed:
             launch(locale, fresh=True)
-            target = LISTINGS / locale / "graphics/phone-screenshots/4.jpg"
+            target = LISTINGS / locale / "graphics/phone-screenshots/5.jpg"
             target.parent.mkdir(parents=True, exist_ok=True)
             screenshot().save(target, quality=90, subsampling=0)
-            print(f"{locale}/4.jpg")
+            print(f"{locale}/5.jpg")
             if args.walkthrough:
                 walkthrough(locale, args.walkthrough / locale)
     finally:

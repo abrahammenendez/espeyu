@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<resources>
+    <string name="action_show_true_view">顯示不反轉的畫面</string>
+    <string name="action_show_mirrored_view">顯示左右反轉的畫面</string>
+    <string name="action_switch_lens">切換相機</string>
+    <string name="action_freeze">定格畫面</string>
+    <string name="action_unfreeze">取消定格</string>
+    <string name="action_turn_brightness_on">自訂螢幕亮度</string>
+    <string name="action_turn_brightness_off">恢復系統亮度</string>
+    <string name="action_turn_ring_light_on">開啟環形燈</string>
+    <string name="action_turn_ring_light_off">關閉環形燈</string>
+
+    <string name="action_about">關於 Espeyu</string>
+
+    <string name="slider_brightness">螢幕亮度</string>
+    <string name="slider_warmth">環形燈色溫</string>
+
+    <string name="about_summary">不左右反轉的全螢幕鏡子，現代且重視隱私。免費、無廣告、開放原始碼。</string>
+    <string name="about_version">版本：%1$s</string>
+    <string name="about_author">作者：Abraham Menéndez</string>
+    <string name="about_license">授權：AGPL-3.0-or-later。AndroidX、Kotlin 和 Material Symbols 採用 Apache-2.0，Inter 和 Buenard 採用 OFL-1.1。</string>
+    <string name="about_source">原始碼／問題回報：</string>
+    <string name="about_privacy_policy">隱私權政策：</string>
+    <string name="about_close">關閉</string>
+
+    <string name="permission_rationale">Espeyu 需要存取你的相機。不會錄影、儲存或傳送任何內容。</string>
+    <string name="permission_grant">允許使用相機</string>
+    <string name="permission_denied">沒有相機存取權，Espeyu 就無法運作。你可以在系統設定中允許存取。</string>
+    <string name="permission_open_settings">開啟設定</string>
+</resources>
