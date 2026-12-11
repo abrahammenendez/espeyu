@@ -1,29 +1,69 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  SPDX-FileCopyrightText: 2026 Lucide Icons and Contributors
-  SPDX-License-Identifier: ISC
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
 -->
-<!-- The launcher glyph cropped to its ink, which is what a mark this small needs. -->
+<!--
+  A chrome blob: one grey band across it, at the angle of a mirror's streaks, and a highlight on
+  the bright part above it. The launcher foreground insets this drawable, so the blob is drawn
+  here only.
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="19dp"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="23dp"
     android:height="23dp"
     android:viewportWidth="54"
-    android:viewportHeight="66">
+    android:viewportHeight="54">
     <group
-        android:scaleX="3"
-        android:scaleY="3"
-        android:translateX="-9"
-        android:translateY="-3">
-        <path
-            android:pathData="M4,10 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"
-            android:strokeColor="@android:color/white"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round"
-            android:strokeWidth="2" />
-        <path
-            android:pathData="M12,18 V22 M7,22 H17 M10,6.6 L8.6,8 M15,7.5 L9.5,13"
-            android:strokeColor="@android:color/white"
-            android:strokeLineCap="round"
-            android:strokeWidth="2" />
+        android:translateX="-27"
+        android:translateY="-27">
+        <path android:pathData="M54,27 C69,26 81,37 81,52 C81,67 72,81 56,81 C40,81 27,72 27,57 C27,42 39,28 54,27 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="72"
+                    android:endY="81"
+                    android:startX="27"
+                    android:startY="27"
+                    android:type="linear">
+                    <item
+                        android:color="#FFFFFFFF"
+                        android:offset="0" />
+                    <item
+                        android:color="#FFC9C8C2"
+                        android:offset="0.34" />
+                    <item
+                        android:color="#FF8A8882"
+                        android:offset="0.47" />
+                    <item
+                        android:color="#FFA19E97"
+                        android:offset="0.55" />
+                    <item
+                        android:color="#FFE9E6DD"
+                        android:offset="0.8" />
+                    <item
+                        android:color="#FF8E8B83"
+                        android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M54,27 C69,26 81,37 81,52 C81,67 72,81 56,81 C40,81 27,72 27,57 C27,42 39,28 54,27 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:centerX="45"
+                    android:centerY="31"
+                    android:gradientRadius="15"
+                    android:type="radial">
+                    <item
+                        android:color="#FFFFFFFF"
+                        android:offset="0" />
+                    <item
+                        android:color="#CCFFFFFF"
+                        android:offset="0.35" />
+                    <item
+                        android:color="#00FFFFFF"
+                        android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
     </group>
 </vector>
