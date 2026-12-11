@@ -3,22 +3,19 @@
 
 package com.abrahammenendez.espeyu.ui.about
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.LinkAnnotation
@@ -40,11 +37,6 @@ private const val PERSONAL_WEBSITE_URL = "https://abrahammenendez.com"
 /** Low enough to leave the reflection alone, high enough to spot in a screenshot. */
 private const val MARK_ALPHA = 0.26f
 
-/** Carries the pale glyph on a bright frame, where it would otherwise wash out. */
-private const val MARK_SHADOW_ALPHA = 0.16f
-
-private val MarkShadow = 1.dp
-
 private val MarkPadding = 12.dp
 
 private val BlockSpacing = 16.dp
@@ -52,21 +44,12 @@ private val BlockSpacing = 16.dp
 /** The app's own glyph, and the way into the about dialog. */
 @Composable
 fun AboutMark(onClick: () -> Unit, modifier: Modifier = Modifier) {
-    val mark = painterResource(R.drawable.ic_mark)
     IconButton(onClick = onClick, modifier = modifier.padding(MarkPadding)) {
-        Box {
-            Icon(
-                painter = mark,
-                contentDescription = null,
-                modifier = Modifier.offset(MarkShadow, MarkShadow),
-                tint = Color.Black.copy(alpha = MARK_SHADOW_ALPHA),
-            )
-            Icon(
-                painter = mark,
-                contentDescription = stringResource(R.string.action_about),
-                tint = Color.White.copy(alpha = MARK_ALPHA),
-            )
-        }
+        Image(
+            painter = painterResource(R.drawable.ic_mark),
+            contentDescription = stringResource(R.string.action_about),
+            alpha = MARK_ALPHA,
+        )
     }
 }
 

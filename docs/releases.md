@@ -66,11 +66,11 @@ ring light, and zoom comparisons are illustrations of the features.
 listing's language, English included. With `--walkthrough DIR` it also saves
 the denied prompt and the about dialog with the text on each, which is how a
 translation gets checked on a real screen.
-[`draw_feature_graphic.py`](../scripts/draw_feature_graphic.py) draws the feature
-graphic in the app's fonts.
+[`draw_play_graphics.py`](../scripts/draw_play_graphics.py) draws the icon and the
+feature graphic, with the mark that `ic_mark.xml` draws and the app's fonts.
 
 ```sh
-uv run scripts/draw_feature_graphic.py
+uv run scripts/draw_play_graphics.py
 uv run scripts/caption_screenshots.py de-DE  # or no locale, for all of them
 ./gradlew installDebug
 uv run scripts/capture_screenshots.py --walkthrough /tmp/espeyu-walkthrough

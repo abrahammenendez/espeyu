@@ -199,7 +199,5 @@ covers the robot account behind all this.
 
 AGPL-3.0-or-later, and [REUSE](https://reuse.software) compliant. The control
 icons under `app/src/main/res/drawable/` are Material Symbols, Apache-2.0. The
-mirror glyph in `ic_launcher_foreground.xml` and `ic_mark.xml` is Lucide's
-[`mirror-round`](https://lucide.dev/icons/mirror-round), ISC. The bundled fonts
-are [Inter](https://rsms.me/inter/) and
+bundled fonts are [Inter](https://rsms.me/inter/) and
 [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono), both OFL-1.1.
