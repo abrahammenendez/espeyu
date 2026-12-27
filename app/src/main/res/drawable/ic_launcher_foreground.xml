@@ -1,28 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  SPDX-FileCopyrightText: 2026 Lucide Icons and Contributors
-  SPDX-License-Identifier: ISC
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
 -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <group
-        android:scaleX="2.5"
-        android:scaleY="2.5"
-        android:translateX="24"
-        android:translateY="24">
-        <path
-            android:pathData="M4,10 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0"
-            android:strokeColor="@color/ic_launcher_foreground"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round"
-            android:strokeWidth="2" />
-        <path
-            android:pathData="M12,18 V22 M7,22 H17 M10,6.6 L8.6,8 M15,7.5 L9.5,13"
-            android:strokeColor="@color/ic_launcher_foreground"
-            android:strokeLineCap="round"
-            android:strokeWidth="2" />
-    </group>
-</vector>
+<!-- A quarter of the 108dp canvas on each side puts the blob inside the 66dp safe zone. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_mark"
+    android:inset="25%" />

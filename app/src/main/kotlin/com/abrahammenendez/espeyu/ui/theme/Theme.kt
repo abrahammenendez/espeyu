@@ -23,5 +23,9 @@ fun EspeyuTheme(content: @Composable () -> Unit) {
         } else {
             darkColorScheme()
         }
-    MaterialTheme(colorScheme = colorScheme, typography = EspeyuTypography, content = content)
+    MaterialTheme(
+        colorScheme = colorScheme,
+        typography = EspeyuTypography,
+        content = content,
+    )
 }

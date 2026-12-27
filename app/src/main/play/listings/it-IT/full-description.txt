@@ -1,0 +1,19 @@
+Uno specchio a schermo intero che di default ti mostra come sei davvero, con fermo immagine, zoom, controllo della luminosità e una luce ad anello sullo schermo.
+
+La fotocamera frontale del telefono ti mostra al contrario, come uno specchio. Ma nessuno ti vede così. Con Espeyu ti vedi come ti vedono gli altri, e la vista specchiata resta sempre a portata di mano.
+
+Funzioni:
+
+* Usa la fotocamera frontale o quella posteriore, a schermo intero.
+* Passa dall’immagine reale a quella specchiata.
+* Blocca l’immagine per guardarla con calma, senza dover restare immobile.
+* Pizzica per lo zoom.
+* Regola la luminosità dello schermo senza toccare le impostazioni del telefono.
+* Illumina il viso con una luce ad anello sul bordo dello schermo, dalla luce diurna a quella calda.
+* Usalo in verticale o in orizzontale.
+
+Espeyu chiede solo l’accesso alla fotocamera. Non ha alcun modo di connettersi a internet, quindi niente di ciò che fai nell’app esce mai dal tuo telefono.
+
+Niente foto, niente video, niente account, niente pubblicità, niente acquisti in app, niente statistiche.
+
+Gratis e open source: https://github.com/abrahammenendez/espeyu

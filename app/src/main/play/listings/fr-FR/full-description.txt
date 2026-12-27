@@ -1,0 +1,19 @@
+Un miroir plein écran qui affiche par défaut votre image réelle, avec arrêt sur image, zoom, réglage de la luminosité et anneau lumineux à l’écran.
+
+La caméra frontale de votre téléphone affiche une image inversée, comme un miroir. Personne ne vous voit ainsi. Espeyu vous permet de vous voir comme les autres vous voient, et l’image inversée reste disponible quand vous en avez besoin.
+
+Fonctionnalités :
+
+* Utilisez la caméra avant ou arrière, en plein écran.
+* Passez de l’image réelle à l’image inversée.
+* Figez l’image pour l’observer de près, sans devoir rester immobile.
+* Pincez pour zoomer.
+* Réglez la luminosité de l’écran sans modifier le réglage de votre téléphone.
+* Éclairez votre visage avec un anneau lumineux sur le bord de l’écran, de la lumière du jour à une lumière chaude.
+* Utilisez l’appli à la verticale ou à l’horizontale.
+
+Espeyu ne demande que l’accès à la caméra. L’appli n’a aucun moyen de se connecter à Internet : rien de ce que vous y faites ne quitte jamais votre téléphone.
+
+Pas de photos, de vidéos, de comptes, de publicités, d’achats intégrés ni de statistiques d’utilisation.
+
+Gratuit et open source : https://github.com/abrahammenendez/espeyu
