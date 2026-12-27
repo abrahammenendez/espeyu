@@ -20,7 +20,9 @@ val uploadKeystorePassword = providers.environmentVariable("GOOGLE_UPLOAD_KEYSTO
 
 android {
     namespace = "com.abrahammenendez.espeyu"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "com.abrahammenendez.espeyu"

@@ -8,7 +8,9 @@ plugins {
 
 android {
     namespace = "com.abrahammenendez.espeyu.benchmark"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         // Macrobenchmark needs the profiling and shell tooling that landed in Android 9.

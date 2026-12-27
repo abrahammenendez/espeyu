@@ -19,7 +19,7 @@ no ads and no in-app purchases.
 
 ## Getting started
 
-Requires the Android SDK.
+Requires Android SDK Platform 37.1.
 [`gradle/gradle-daemon-jvm.properties`](gradle/gradle-daemon-jvm.properties) pins
 the build to JDK 25, which Gradle provisions itself when the machine has none.
 
@@ -69,14 +69,9 @@ artifact's API, and it cannot read the displayed frame back.
 
 ### The controls
 
-One floating toolbar, matched by hand to `FloatingToolbarTokens` in Material 3
-1.4.0: 64dp tall, 8dp of padding, 4dp between buttons, and 16dp off the screen
-edge. `HorizontalFloatingToolbar` is the component for this, and it is not
-usable here, since it lands in material3 1.5.0-alpha and is still opt-in
-experimental, while the tokens it would apply ship in the stable release. The
-bar takes its width from the button row through `IntrinsicSize.Min`, so a
-slider opening above the buttons is exactly as wide as they are and the bar
-never carries dead space.
+The toolbar puts the brightness and warmth sliders above the buttons in one
+surface. `IntrinsicSize.Min` takes the width from the button row, so opening a
+slider does not make the bar wider.
 
 Each button plays a haptic when it acts, since your eyes are on your own face
 and not on the bar. The toggles use `ToggleOn` and `ToggleOff`, the lens switch

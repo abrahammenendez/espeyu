@@ -17,12 +17,15 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.FilledIconToggleButton
+import androidx.compose.material3.FloatingToolbarDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
@@ -38,7 +41,7 @@ import com.abrahammenendez.espeyu.R
 
 private val ControlSpacing = 4.dp
 
-private val ControlPadding = 8.dp
+private val SliderIconSpacing = 8.dp
 
 /** Insets the track so a thumb near maximum stays clear of the rounded corner. */
 private val SliderInset = 8.dp
@@ -71,7 +74,8 @@ fun MirrorControls(
         color = MaterialTheme.colorScheme.surfaceContainer,
     ) {
         Column(
-            modifier = Modifier.width(IntrinsicSize.Min).padding(ControlPadding),
+            modifier =
+                Modifier.width(IntrinsicSize.Min).padding(FloatingToolbarDefaults.ContentPadding),
             verticalArrangement = Arrangement.spacedBy(ControlSpacing),
         ) {
             if (settings.brightness.isOverridden) {
@@ -202,7 +206,7 @@ private fun ControlSlider(
 ) {
     Row(
         modifier = Modifier.padding(horizontal = SliderInset),
-        horizontalArrangement = Arrangement.spacedBy(ControlPadding),
+        horizontalArrangement = Arrangement.spacedBy(SliderIconSpacing),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(
@@ -210,8 +214,10 @@ private fun ControlSlider(
             contentDescription = null,
             modifier = Modifier.size(SliderIconSize),
         )
+        val sliderState = remember { SliderState(value) }
+        sliderState.value = value
         Slider(
-            value = value,
+            state = sliderState,
             onValueChange = onValueChange,
             modifier = Modifier.semantics { contentDescription = label },
         )
