@@ -28,12 +28,11 @@ separate job.
   its `STREAMING` state "might happen prematurely". The mirror flip and the ring
   light's rounded window are `graphicsLayer` transforms on that view, and freeze
   reads the frame back the moment `STREAMING` arrives.
-- **The controls bar is a floating toolbar built by hand.**
-  `HorizontalFloatingToolbar` needs material3 1.5.0-alpha and is experimental, so
-  `MirrorControls` matches `FloatingToolbarTokens` from 1.4.0 instead. The bar
-  takes its width from the button row through `IntrinsicSize.Min`. `CircleShape`
-  looks right on the one-row bar and turns into an ellipse the moment a slider
-  stacks on top, which is why the shape is `shapes.extraLarge`.
+- **The controls share one surface.** `MirrorControls` uses Material 3's
+  `FloatingToolbarDefaults` for spacing. `HorizontalFloatingToolbar` adds a
+  collapse action even when there are no leading or trailing items to hide.
+  The sliders need a rounded rectangle when they stack above the buttons, so
+  the surface uses `shapes.extraLarge`.
 - **The front camera preview arrives mirrored and the back camera does not.**
   `isViewfinderFlipped` is the only place that knows this. Anything that changes
   how the viewfinder is transformed goes through it, and `ViewfinderFlipTest`
@@ -54,9 +53,6 @@ separate job.
 - **`androidx.baselineprofile` is pinned to a release candidate.** 1.4.x does not
   understand AGP 9's DSL and fails with "Module `:app` is not a supported android
   module". Move it back to stable once 1.5.0 ships.
-- **Robolectric is pinned to `sdk=36`** in
-  `app/src/test/resources/robolectric.properties`, one below `targetSdk`, which
-  is as far as 4.16.1 goes.
 - **`MirrorViewModelTest` runs on the plain JVM** with `Dispatchers.Main` set to
   `Unconfined`, against a real preferences store on a temporary file. It waits
   for results instead of advancing virtual time, and clears its

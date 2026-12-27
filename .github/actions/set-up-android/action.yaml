@@ -13,7 +13,7 @@ runs:
     - name: Set up the Android SDK
       uses: android-actions/setup-android@v4
       with:
-        packages: 'platforms;android-37.0 build-tools;36.0.0'
+        packages: 'platforms;android-37.1 build-tools;36.0.0'
     # The caching this action reaches for by default is proprietary and carries
     # Gradle's own terms of use. Basic caching is the MIT one.
     - name: Set up Gradle

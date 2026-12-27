@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.material3.FloatingToolbarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -29,15 +30,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.abrahammenendez.espeyu.BuildConfig
 import com.abrahammenendez.espeyu.ui.about.AboutDialog
 import com.abrahammenendez.espeyu.ui.about.AboutMark
-
-/** FloatingToolbarTokens.ContainerExternalPadding: how far a floating bar sits off the edge. */
-private val ScreenEdgePadding = 16.dp
 
 @Composable
 fun MirrorScreen(
@@ -124,7 +121,8 @@ fun MirrorScreen(
                     isTouchingControls = isActive
                     if (!isActive) controls.keepAlive()
                 },
-                modifier = Modifier.safeDrawingPadding().padding(ScreenEdgePadding),
+                modifier =
+                    Modifier.safeDrawingPadding().padding(FloatingToolbarDefaults.ScreenOffset),
             )
         }
 
