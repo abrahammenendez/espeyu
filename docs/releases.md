@@ -42,9 +42,39 @@ a side whose long side is at most twice the short one.
 English is the default language, so it is the listing anyone without a
 translation sees. `listings/es-ES/` and `listings/es-419/` hold the Spanish text
 for Spain and Latin America, which differ only in a few words, and the same phone
-screenshots with Spanish titles. Neither has its own icon or feature graphic, so
-Play shows the English ones. Play documents no fallback from one Spanish listing
-to the other, so a change to one goes into both. Release notes stay English only.
+screenshots with Spanish titles. `ar`, `de-DE`, `fr-FR`, `hi-IN`, `id`, `it-IT`,
+`ja-JP`, `ko-KR`, `pl-PL`, `pt-BR`, `ru-RU`, `th`, `tr-TR`, `vi`, and `zh-TW` hold
+Arabic, German, French, Hindi, Indonesian, Italian, Japanese, Korean, Polish,
+Brazilian Portuguese, Russian, Thai, Turkish, Vietnamese, and Traditional Chinese
+the same way. The app's Traditional Chinese sits in `values-b+zh+Hant`, so phones
+set to Hong Kong or Macau Chinese get it too, while only Taiwan has a listing. None
+has its own icon or feature graphic, so Play shows the English ones. Play
+documents no fallback from one Spanish listing to the other, so a change to one
+goes into both. Release notes stay English only.
+
+Three scripts make the graphics, and each lists its Python packages
+at the top, so `uv run` installs them. Arabic, Hindi, and Thai captions also need
+FriBiDi (`brew install fribidi`) for Pillow to join and order their letters.
+[`caption_screenshots.py`](../scripts/caption_screenshots.py) holds the
+captions of screenshots 1 to 4 and composes them from the portrait and controls
+in `scripts/assets/play-screenshots/`, including English. The portrait is by
+[Anna Alexes on Pexels](https://www.pexels.com/photo/female-touching-long-hair-while-standing-in-room-7682976/),
+used under the [Pexels licence](../LICENSES/LicenseRef-Pexels.txt). The brightness,
+ring light, and zoom comparisons are illustrations of the features.
+[`capture_screenshots.py`](../scripts/capture_screenshots.py) takes screenshot
+5, the camera prompt, from an emulator with the debug build installed, in every
+listing's language, English included. With `--walkthrough DIR` it also saves
+the denied prompt and the about dialog with the text on each, which is how a
+translation gets checked on a real screen.
+[`draw_play_graphics.py`](../scripts/draw_play_graphics.py) draws the icon and the
+feature graphic, with the mark that `ic_mark.xml` draws and the app's fonts.
+
+```sh
+uv run scripts/draw_play_graphics.py
+uv run scripts/caption_screenshots.py de-DE  # or no locale, for all of them
+./gradlew installDebug
+uv run scripts/capture_screenshots.py --walkthrough /tmp/espeyu-walkthrough
+```
 
 The default language and the contact details sit together in `play/`, because
 Play replaces them as one: a detail missing from the repository is blanked.

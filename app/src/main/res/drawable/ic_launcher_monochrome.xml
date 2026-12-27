@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Abraham Menéndez
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<!--
+  A themed icon takes one colour, so the chrome cannot show. Two glints cut out of the blob, the
+  usual sign for a mirror, keep it from reading as a plain disc. A single slash along the grey band
+  would read as a "no entry" sign.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@android:color/white"
+        android:fillType="evenOdd"
+        android:pathData="M54,27 C69,26 81,37 81,52 C81,67 72,81 56,81 C40,81 27,72 27,57 C27,42 39,28 54,27 Z M44.86,40.14 L40.14,44.86 A3.38,3.38 0 0 0 44.91,49.64 L49.64,44.91 A3.38,3.38 0 0 0 44.86,40.14 Z M61.74,43.18 L43.18,61.74 A3.38,3.38 0 0 0 47.95,66.51 L66.51,47.95 A3.38,3.38 0 0 0 61.74,43.18 Z" />
+</vector>
